@@ -1,0 +1,5334 @@
+{"schemaVersion": 1, "revision": 1, "collections":
+[
+  {
+    "id": "seasonal_01",
+    "title": "Новогодняя классика",
+    "start": "12-20",
+    "end": "01-10",
+    "entries": [
+      {
+        "name": "Ирония судьбы, или С лёгким паром!",
+        "year": 1975,
+        "imdb": "tt0073179",
+        "original": "The Irony of Fate, or Enjoy Your Bath!"
+      },
+      {
+        "name": "Карнавальная ночь",
+        "year": 1956,
+        "imdb": "tt0049397",
+        "original": "Carnival Night"
+      },
+      {
+        "name": "Чародеи",
+        "year": 1982,
+        "imdb": "tt0083730",
+        "original": "The Wizards"
+      },
+      {
+        "name": "Гринч — похититель Рождества",
+        "year": 2000,
+        "imdb": "tt0170016",
+        "original": "How the Grinch Stole Christmas"
+      },
+      {
+        "name": "Операция «Ы» и другие приключения Шурика",
+        "year": 1965,
+        "imdb": "tt0059550",
+        "original": "Operation Y and Shurik's Other Adventures"
+      },
+      {
+        "name": "Иван Васильевич меняет профессию",
+        "year": 1973,
+        "imdb": "tt0070233",
+        "original": "Ivan Vasilievich: Back to the Future"
+      },
+      {
+        "name": "Джентльмены удачи",
+        "year": 1971,
+        "imdb": "tt0068519",
+        "original": "Gentlemen of Fortune"
+      },
+      {
+        "name": "Бриллиантовая рука",
+        "year": 1969,
+        "imdb": "tt0062759",
+        "original": "The Diamond Arm"
+      },
+      {
+        "name": "Один дома",
+        "year": 1990,
+        "imdb": "tt0099785",
+        "original": "Home Alone"
+      },
+      {
+        "name": "Один дома 2: Затерянный в Нью-Йорке",
+        "year": 1992,
+        "imdb": "tt0104431",
+        "original": "Home Alone 2: Lost in New York"
+      },
+      {
+        "name": "Поменяться местами",
+        "year": 1983,
+        "imdb": "tt0086465",
+        "original": "Trading Places"
+      },
+      {
+        "name": "Чудо на 34-й улице",
+        "year": 1994,
+        "imdb": "tt0110527",
+        "original": "Miracle on 34th Street"
+      },
+      {
+        "name": "Санта-Клаус",
+        "year": 1994,
+        "imdb": "tt0111070",
+        "original": "The Santa Clause"
+      },
+      {
+        "name": "Семьянин",
+        "year": 2000,
+        "imdb": "tt0218967",
+        "original": "The Family Man"
+      },
+      {
+        "name": "Четыре Рождества",
+        "year": 2008,
+        "imdb": "tt0369436",
+        "original": "Four Christmases"
+      },
+      {
+        "name": "Вечера на хуторе близ Диканьки",
+        "year": 1961,
+        "imdb": "tt0057637",
+        "original": "Evenings on a Farm Near Dikanka"
+      },
+      {
+        "name": "Кудряшка Сью",
+        "year": 1991,
+        "imdb": "tt0101635",
+        "original": "Curly Sue"
+      },
+      {
+        "name": "Неспящие в Сиэтле",
+        "year": 1993,
+        "imdb": "tt0108160",
+        "original": "Sleepless in Seattle"
+      },
+      {
+        "name": "Когда Гарри встретил Салли",
+        "year": 1989,
+        "imdb": "tt0098635",
+        "original": "When Harry Met Sally..."
+      },
+      {
+        "name": "Дневник Бриджит Джонс",
+        "year": 2001,
+        "imdb": "tt0243155",
+        "original": "Bridget Jones's Diary"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_02",
+    "title": "Снежные истории",
+    "start": "01-03",
+    "end": "01-15",
+    "entries": [
+      {
+        "name": "Фарго",
+        "year": 1996,
+        "imdb": "tt0116282",
+        "original": "Fargo"
+      },
+      {
+        "name": "Омерзительная восьмёрка",
+        "year": 2015,
+        "imdb": "tt3460252",
+        "original": "The Hateful Eight"
+      },
+      {
+        "name": "Выживший",
+        "year": 2015,
+        "imdb": "tt1663202",
+        "original": "The Revenant"
+      },
+      {
+        "name": "Нечто",
+        "year": 1982,
+        "imdb": "tt0084787",
+        "original": "The Thing"
+      },
+      {
+        "name": "Сияние",
+        "year": 1980,
+        "imdb": "tt0081505",
+        "original": "The Shining"
+      },
+      {
+        "name": "30 дней ночи",
+        "year": 2007,
+        "imdb": "tt0389722",
+        "original": "30 Days of Night"
+      },
+      {
+        "name": "Схватка",
+        "year": 2011,
+        "imdb": "tt1601913",
+        "original": "The Grey"
+      },
+      {
+        "name": "Ветреная река",
+        "year": 2017,
+        "imdb": "tt5362988",
+        "original": "Wind River"
+      },
+      {
+        "name": "Отель «Гранд Будапешт»",
+        "year": 2014,
+        "imdb": "tt2278388",
+        "original": "The Grand Budapest Hotel"
+      },
+      {
+        "name": "Девушка с татуировкой дракона",
+        "year": 2011,
+        "imdb": "tt1568346",
+        "original": "The Girl with the Dragon Tattoo"
+      },
+      {
+        "name": "Белый плен",
+        "year": 2006,
+        "imdb": "tt0397313",
+        "original": "Eight Below"
+      },
+      {
+        "name": "На грани",
+        "year": 1997,
+        "imdb": "tt0119051",
+        "original": "The Edge"
+      },
+      {
+        "name": "Замёрзшие",
+        "year": 2010,
+        "imdb": "tt1323045",
+        "original": "Frozen"
+      },
+      {
+        "name": "Эверест",
+        "year": 2015,
+        "imdb": "tt2719848",
+        "original": "Everest"
+      },
+      {
+        "name": "Общество снега",
+        "year": 2023,
+        "imdb": "tt16277242",
+        "original": "Society of the Snow"
+      },
+      {
+        "name": "Скалолаз",
+        "year": 1993,
+        "imdb": "tt0106582",
+        "original": "Cliffhanger"
+      },
+      {
+        "name": "Мерзлая земля",
+        "year": 2013,
+        "imdb": "tt2005374",
+        "original": "The Frozen Ground"
+      },
+      {
+        "name": "Статский советник",
+        "year": 2005,
+        "imdb": "tt0450158",
+        "original": "The State Counsellor"
+      },
+      {
+        "name": "Сибирский цирюльник",
+        "year": 1998,
+        "imdb": "tt0120125",
+        "original": "The Barber of Siberia"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_03",
+    "title": "Вселенная Marvel",
+    "start": "02-01",
+    "end": "02-12",
+    "entries": [
+      {
+        "name": "Железный человек",
+        "year": 2008,
+        "imdb": "tt0371746",
+        "original": "Iron Man"
+      },
+      {
+        "name": "Невероятный Халк",
+        "year": 2008,
+        "imdb": "tt0800080",
+        "original": "The Incredible Hulk"
+      },
+      {
+        "name": "Железный человек 2",
+        "year": 2010,
+        "imdb": "tt1228705",
+        "original": "Iron Man 2"
+      },
+      {
+        "name": "Тор",
+        "year": 2011,
+        "imdb": "tt0800369",
+        "original": "Thor"
+      },
+      {
+        "name": "Первый мститель",
+        "year": 2011,
+        "imdb": "tt0458339",
+        "original": "Captain America: The First Avenger"
+      },
+      {
+        "name": "Мстители",
+        "year": 2012,
+        "imdb": "tt0848228",
+        "original": "The Avengers"
+      },
+      {
+        "name": "Первый мститель: Другая война",
+        "year": 2014,
+        "imdb": "tt1843866",
+        "original": "Captain America: The Winter Soldier"
+      },
+      {
+        "name": "Стражи Галактики",
+        "year": 2014,
+        "imdb": "tt2015381",
+        "original": "Guardians of the Galaxy"
+      },
+      {
+        "name": "Человек-муравей",
+        "year": 2015,
+        "imdb": "tt0478970",
+        "original": "Ant-Man"
+      },
+      {
+        "name": "Дэдпул",
+        "year": 2016,
+        "imdb": "tt1431045",
+        "original": "Deadpool"
+      },
+      {
+        "name": "Первый мститель: Противостояние",
+        "year": 2016,
+        "imdb": "tt3498820",
+        "original": "Captain America: Civil War"
+      },
+      {
+        "name": "Доктор Стрэндж",
+        "year": 2016,
+        "imdb": "tt1211837",
+        "original": "Doctor Strange"
+      },
+      {
+        "name": "Логан",
+        "year": 2017,
+        "imdb": "tt3315342",
+        "original": "Logan"
+      },
+      {
+        "name": "Стражи Галактики. Часть 2",
+        "year": 2017,
+        "imdb": "tt3896198",
+        "original": "Guardians of the Galaxy Vol. 2"
+      },
+      {
+        "name": "Человек-паук: Возвращение домой",
+        "year": 2017,
+        "imdb": "tt2250912",
+        "original": "Spider-Man: Homecoming"
+      },
+      {
+        "name": "Тор: Рагнарёк",
+        "year": 2017,
+        "imdb": "tt3501632",
+        "original": "Thor: Ragnarok"
+      },
+      {
+        "name": "Чёрная пантера",
+        "year": 2018,
+        "imdb": "tt1825683",
+        "original": "Black Panther"
+      },
+      {
+        "name": "Мстители: Война бесконечности",
+        "year": 2018,
+        "imdb": "tt4154756",
+        "original": "Avengers: Infinity War"
+      },
+      {
+        "name": "Мстители: Финал",
+        "year": 2019,
+        "imdb": "tt4154796",
+        "original": "Avengers: Endgame"
+      },
+      {
+        "name": "Человек-паук: Нет пути домой",
+        "year": 2021,
+        "imdb": "tt10872600",
+        "original": "Spider-Man: No Way Home"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_04",
+    "title": "Любовь на экране",
+    "start": "02-13",
+    "end": "02-16",
+    "entries": [
+      {
+        "name": "Ла-Ла Ленд",
+        "year": 2016,
+        "imdb": "tt3783958",
+        "original": "La La Land"
+      },
+      {
+        "name": "Вечное сияние чистого разума",
+        "year": 2004,
+        "imdb": "tt0338013",
+        "original": "Eternal Sunshine of the Spotless Mind"
+      },
+      {
+        "name": "Она",
+        "year": 2013,
+        "imdb": "tt1798709",
+        "original": "Her"
+      },
+      {
+        "name": "Титаник",
+        "year": 1997,
+        "imdb": "tt0120338",
+        "original": "Titanic"
+      },
+      {
+        "name": "Дневник памяти",
+        "year": 2004,
+        "imdb": "tt0332280",
+        "original": "The Notebook"
+      },
+      {
+        "name": "Перед рассветом",
+        "year": 1995,
+        "imdb": "tt0112471",
+        "original": "Before Sunrise"
+      },
+      {
+        "name": "Перед закатом",
+        "year": 2004,
+        "imdb": "tt0381681",
+        "original": "Before Sunset"
+      },
+      {
+        "name": "500 дней лета",
+        "year": 2009,
+        "imdb": "tt1022603",
+        "original": "500 Days of Summer"
+      },
+      {
+        "name": "Гордость и предубеждение",
+        "year": 2005,
+        "imdb": "tt0414387",
+        "original": "Pride & Prejudice"
+      },
+      {
+        "name": "Бойфренд из будущего",
+        "year": 2013,
+        "imdb": "tt2194499",
+        "original": "About Time"
+      },
+      {
+        "name": "Реальная любовь",
+        "year": 2003,
+        "imdb": "tt0314331",
+        "original": "Love Actually"
+      },
+      {
+        "name": "Ромео + Джульетта",
+        "year": 1996,
+        "imdb": "tt0117509",
+        "original": "Romeo + Juliet"
+      },
+      {
+        "name": "Ноттинг Хилл",
+        "year": 1999,
+        "imdb": "tt0125439",
+        "original": "Notting Hill"
+      },
+      {
+        "name": "Искупление",
+        "year": 2007,
+        "imdb": "tt0783233",
+        "original": "Atonement"
+      },
+      {
+        "name": "Прошлые жизни",
+        "year": 2023,
+        "imdb": "tt13238346",
+        "original": "Past Lives"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_05",
+    "title": "Женщины, изменившие историю",
+    "start": "03-01",
+    "end": "03-10",
+    "entries": [
+      {
+        "name": "Эрин Брокович",
+        "year": 2000,
+        "imdb": "tt0195685",
+        "original": "Erin Brockovich"
+      },
+      {
+        "name": "Скрытые фигуры",
+        "year": 2016,
+        "imdb": "tt4846340",
+        "original": "Hidden Figures"
+      },
+      {
+        "name": "Джой",
+        "year": 2015,
+        "imdb": "tt2446980",
+        "original": "Joy"
+      },
+      {
+        "name": "Дикая",
+        "year": 2014,
+        "imdb": "tt2305051",
+        "original": "Wild"
+      },
+      {
+        "name": "Суфражистка",
+        "year": 2015,
+        "imdb": "tt3077214",
+        "original": "Suffragette"
+      },
+      {
+        "name": "Джеки",
+        "year": 2016,
+        "imdb": "tt1619029",
+        "original": "Jackie"
+      },
+      {
+        "name": "Фрида",
+        "year": 2002,
+        "imdb": "tt0120679",
+        "original": "Frida"
+      },
+      {
+        "name": "Колетт",
+        "year": 2018,
+        "imdb": "tt5437928",
+        "original": "Colette"
+      },
+      {
+        "name": "Битва полов",
+        "year": 2017,
+        "imdb": "tt4622512",
+        "original": "Battle of the Sexes"
+      },
+      {
+        "name": "По половому признаку",
+        "year": 2018,
+        "imdb": "tt4669788",
+        "original": "On the Basis of Sex"
+      },
+      {
+        "name": "Амелия",
+        "year": 2009,
+        "imdb": "tt1129445",
+        "original": "Amelia"
+      },
+      {
+        "name": "Железная леди",
+        "year": 2011,
+        "imdb": "tt1007029",
+        "original": "The Iron Lady"
+      },
+      {
+        "name": "Большие глаза",
+        "year": 2014,
+        "imdb": "tt1126590",
+        "original": "Big Eyes"
+      },
+      {
+        "name": "Опасный элемент",
+        "year": 2019,
+        "imdb": "tt6017756",
+        "original": "Radioactive"
+      },
+      {
+        "name": "Голда. Судный день",
+        "year": 2023,
+        "imdb": "tt14454876",
+        "original": "Golda"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_06",
+    "title": "Весна всё изменит",
+    "start": "03-11",
+    "end": "03-20",
+    "entries": [
+      {
+        "name": "Амели",
+        "year": 2001,
+        "imdb": "tt0211915",
+        "original": "Amélie"
+      },
+      {
+        "name": "Невероятная жизнь Уолтера Митти",
+        "year": 2013,
+        "imdb": "tt0359950",
+        "original": "The Secret Life of Walter Mitty"
+      },
+      {
+        "name": "1+1",
+        "year": 2011,
+        "imdb": "tt1675434",
+        "original": "The Intouchables"
+      },
+      {
+        "name": "Полночь в Париже",
+        "year": 2011,
+        "imdb": "tt1605783",
+        "original": "Midnight in Paris"
+      },
+      {
+        "name": "Шоколад",
+        "year": 2000,
+        "imdb": "tt0241303",
+        "original": "Chocolat"
+      },
+      {
+        "name": "Большая рыба",
+        "year": 2003,
+        "imdb": "tt0319061",
+        "original": "Big Fish"
+      },
+      {
+        "name": "Ешь, молись, люби",
+        "year": 2010,
+        "imdb": "tt0879870",
+        "original": "Eat Pray Love"
+      },
+      {
+        "name": "Тайная жизнь пчёл",
+        "year": 2008,
+        "imdb": "tt0416212",
+        "original": "The Secret Life of Bees"
+      },
+      {
+        "name": "Маленькая мисс Счастье",
+        "year": 2006,
+        "imdb": "tt0449059",
+        "original": "Little Miss Sunshine"
+      },
+      {
+        "name": "Письма к Джульетте",
+        "year": 2010,
+        "imdb": "tt0892318",
+        "original": "Letters to Juliet"
+      },
+      {
+        "name": "Джули и Джулия: Готовим счастье по рецепту",
+        "year": 2009,
+        "imdb": "tt1135503",
+        "original": "Julie & Julia"
+      },
+      {
+        "name": "Пряности и страсти",
+        "year": 2014,
+        "imdb": "tt2980648",
+        "original": "The Hundred-Foot Journey"
+      },
+      {
+        "name": "Вторая жизнь Уве",
+        "year": 2015,
+        "imdb": "tt4080728",
+        "original": "A Man Called Ove"
+      },
+      {
+        "name": "Мамма MIA!",
+        "year": 2008,
+        "imdb": "tt0795421",
+        "original": "Mamma Mia!"
+      },
+      {
+        "name": "Вики Кристина Барселона",
+        "year": 2008,
+        "imdb": "tt0497465",
+        "original": "Vicky Cristina Barcelona"
+      },
+      {
+        "name": "Римские каникулы",
+        "year": 1953,
+        "imdb": "tt0046250",
+        "original": "Roman Holiday"
+      },
+      {
+        "name": "500 дней лета",
+        "year": 2009,
+        "imdb": "tt1022603",
+        "original": "(500) Days of Summer"
+      },
+      {
+        "name": "Мой парень — псих",
+        "year": 2012,
+        "imdb": "tt1045658",
+        "original": "Silver Linings Playbook"
+      },
+      {
+        "name": "Красотка",
+        "year": 1990,
+        "imdb": "tt0100405",
+        "original": "Pretty Woman"
+      },
+      {
+        "name": "Четыре свадьбы и одни похороны",
+        "year": 1994,
+        "imdb": "tt0109831",
+        "original": "Four Weddings and a Funeral"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_07",
+    "title": "За пределами Земли",
+    "start": "04-01",
+    "end": "04-15",
+    "entries": [
+      {
+        "name": "Интерстеллар",
+        "year": 2014,
+        "imdb": "tt0816692",
+        "original": "Interstellar"
+      },
+      {
+        "name": "2001 год: Космическая одиссея",
+        "year": 1968,
+        "imdb": "tt0062622",
+        "original": "2001: A Space Odyssey"
+      },
+      {
+        "name": "Марсианин",
+        "year": 2015,
+        "imdb": "tt3659388",
+        "original": "The Martian"
+      },
+      {
+        "name": "Гравитация",
+        "year": 2013,
+        "imdb": "tt1454468",
+        "original": "Gravity"
+      },
+      {
+        "name": "Прибытие",
+        "year": 2016,
+        "imdb": "tt2543164",
+        "original": "Arrival"
+      },
+      {
+        "name": "Аполлон-13",
+        "year": 1995,
+        "imdb": "tt0112384",
+        "original": "Apollo 13"
+      },
+      {
+        "name": "Человек на Луне",
+        "year": 2018,
+        "imdb": "tt1213641",
+        "original": "First Man"
+      },
+      {
+        "name": "Луна 2112",
+        "year": 2009,
+        "imdb": "tt1182345",
+        "original": "Moon"
+      },
+      {
+        "name": "Контакт",
+        "year": 1997,
+        "imdb": "tt0118884",
+        "original": "Contact"
+      },
+      {
+        "name": "Солярис",
+        "year": 1972,
+        "imdb": "tt0069293",
+        "original": "Solaris"
+      },
+      {
+        "name": "Космические ковбои",
+        "year": 2000,
+        "imdb": "tt0186566",
+        "original": "Space Cowboys"
+      },
+      {
+        "name": "Пекло",
+        "year": 2007,
+        "imdb": "tt0448134",
+        "original": "Sunshine"
+      },
+      {
+        "name": "Время первых",
+        "year": 2017,
+        "imdb": "tt6673840",
+        "original": "The Spacewalker"
+      },
+      {
+        "name": "Салют-7",
+        "year": 2017,
+        "imdb": "tt6537238",
+        "original": "Salyut-7"
+      },
+      {
+        "name": "К звёздам",
+        "year": 2019,
+        "imdb": "tt2935510",
+        "original": "Ad Astra"
+      },
+      {
+        "name": "Чужой",
+        "year": 1979,
+        "imdb": "tt0078748",
+        "original": "Alien"
+      },
+      {
+        "name": "Чужие",
+        "year": 1986,
+        "imdb": "tt0090605",
+        "original": "Aliens"
+      },
+      {
+        "name": "Прометей",
+        "year": 2012,
+        "imdb": "tt1446714",
+        "original": "Prometheus"
+      },
+      {
+        "name": "Пассажиры",
+        "year": 2016,
+        "imdb": "tt1355644",
+        "original": "Passengers"
+      },
+      {
+        "name": "Пятый элемент",
+        "year": 1997,
+        "imdb": "tt0119116",
+        "original": "The Fifth Element"
+      },
+      {
+        "name": "Автостопом по галактике",
+        "year": 2005,
+        "imdb": "tt0371724",
+        "original": "The Hitchhiker's Guide to the Galaxy"
+      },
+      {
+        "name": "Армагеддон",
+        "year": 1998,
+        "imdb": "tt0120591",
+        "original": "Armageddon"
+      },
+      {
+        "name": "Звездный десант",
+        "year": 1997,
+        "imdb": "tt0120201",
+        "original": "Starship Troopers"
+      },
+      {
+        "name": "Обливион",
+        "year": 2013,
+        "imdb": "tt1483013",
+        "original": "Oblivion"
+      },
+      {
+        "name": "Звездный путь",
+        "year": 2009,
+        "imdb": "tt0796366",
+        "original": "Star Trek"
+      },
+      {
+        "name": "Дюна",
+        "year": 2021,
+        "imdb": "tt1160419",
+        "original": "Dune"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_08",
+    "title": "Основано на реальных событиях",
+    "start": "04-16",
+    "end": "04-30",
+    "entries": [
+      {
+        "name": "Оппенгеймер",
+        "year": 2023,
+        "imdb": "tt15398776",
+        "original": "Oppenheimer"
+      },
+      {
+        "name": "Игра в имитацию",
+        "year": 2014,
+        "imdb": "tt2084970",
+        "original": "The Imitation Game"
+      },
+      {
+        "name": "Поймай меня, если сможешь",
+        "year": 2002,
+        "imdb": "tt0264464",
+        "original": "Catch Me If You Can"
+      },
+      {
+        "name": "В центре внимания",
+        "year": 2015,
+        "imdb": "tt1895587",
+        "original": "Spotlight"
+      },
+      {
+        "name": "Игра на понижение",
+        "year": 2015,
+        "imdb": "tt1596363",
+        "original": "The Big Short"
+      },
+      {
+        "name": "Гонка",
+        "year": 2013,
+        "imdb": "tt1979320",
+        "original": "Rush"
+      },
+      {
+        "name": "Ford против Ferrari",
+        "year": 2019,
+        "imdb": "tt1950186",
+        "original": "Ford v Ferrari"
+      },
+      {
+        "name": "Человек, который изменил всё",
+        "year": 2011,
+        "imdb": "tt1210166",
+        "original": "Moneyball"
+      },
+      {
+        "name": "Король говорит!",
+        "year": 2010,
+        "imdb": "tt1504320",
+        "original": "The King's Speech"
+      },
+      {
+        "name": "Социальная сеть",
+        "year": 2010,
+        "imdb": "tt1285016",
+        "original": "The Social Network"
+      },
+      {
+        "name": "Игры разума",
+        "year": 2001,
+        "imdb": "tt0268978",
+        "original": "A Beautiful Mind"
+      },
+      {
+        "name": "Невидимая сторона",
+        "year": 2009,
+        "imdb": "tt0878804",
+        "original": "The Blind Side"
+      },
+      {
+        "name": "Невозможное",
+        "year": 2012,
+        "imdb": "tt1649419",
+        "original": "The Impossible"
+      },
+      {
+        "name": "Далласский клуб покупателей",
+        "year": 2013,
+        "imdb": "tt0790636",
+        "original": "Dallas Buyers Club"
+      },
+      {
+        "name": "Тринадцать жизней",
+        "year": 2022,
+        "imdb": "tt12262116",
+        "original": "Thirteen Lives"
+      },
+      {
+        "name": "Волк с Уолл-стрит",
+        "year": 2013,
+        "imdb": "tt0993846",
+        "original": "The Wolf of Wall Street"
+      },
+      {
+        "name": "Основатель",
+        "year": 2016,
+        "imdb": "tt4276820",
+        "original": "The Founder"
+      },
+      {
+        "name": "Выживший",
+        "year": 2015,
+        "imdb": "tt1663202",
+        "original": "The Revenant"
+      },
+      {
+        "name": "Сноуден",
+        "year": 2016,
+        "imdb": "tt3774114",
+        "original": "Snowden"
+      },
+      {
+        "name": "Авиатор",
+        "year": 2004,
+        "imdb": "tt0338751",
+        "original": "The Aviator"
+      },
+      {
+        "name": "Богемская рапсодия",
+        "year": 2018,
+        "imdb": "tt1727824",
+        "original": "Bohemian Rhapsody"
+      },
+      {
+        "name": "Джобс: Империя соблазна",
+        "year": 2013,
+        "imdb": "tt2357129",
+        "original": "Jobs"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_09",
+    "title": "Истории о войне",
+    "start": "05-01",
+    "end": "05-10",
+    "entries": [
+      {
+        "name": "Спасти рядового Райана",
+        "year": 1998,
+        "imdb": "tt0120815",
+        "original": "Saving Private Ryan"
+      },
+      {
+        "name": "Список Шиндлера",
+        "year": 1993,
+        "imdb": "tt0108052",
+        "original": "Schindler's List"
+      },
+      {
+        "name": "Иди и смотри",
+        "year": 1985,
+        "imdb": "tt0091251",
+        "original": "Come and See"
+      },
+      {
+        "name": "Пианист",
+        "year": 2002,
+        "imdb": "tt0253474",
+        "original": "The Pianist"
+      },
+      {
+        "name": "Дюнкерк",
+        "year": 2017,
+        "imdb": "tt5013056",
+        "original": "Dunkirk"
+      },
+      {
+        "name": "1917",
+        "year": 2019,
+        "imdb": "tt8579674",
+        "original": "1917"
+      },
+      {
+        "name": "Жизнь прекрасна",
+        "year": 1997,
+        "imdb": "tt0118799",
+        "original": "Life Is Beautiful"
+      },
+      {
+        "name": "Они сражались за Родину",
+        "year": 1975,
+        "imdb": "tt0073488",
+        "original": "They Fought for Their Country"
+      },
+      {
+        "name": "Летят журавли",
+        "year": 1957,
+        "imdb": "tt0050634",
+        "original": "The Cranes Are Flying"
+      },
+      {
+        "name": "А зори здесь тихие",
+        "year": 1972,
+        "imdb": "tt0068161",
+        "original": "The Dawns Here Are Quiet"
+      },
+      {
+        "name": "Баллада о солдате",
+        "year": 1959,
+        "imdb": "tt0052600",
+        "original": "Ballad of a Soldier"
+      },
+      {
+        "name": "Судьба человека",
+        "year": 1959,
+        "imdb": "tt0053317",
+        "original": "Fate of a Man"
+      },
+      {
+        "name": "В бой идут одни «старики»",
+        "year": 1973,
+        "imdb": "tt0070861",
+        "original": "Only Old Men Are Going to Battle"
+      },
+      {
+        "name": "Белорусский вокзал",
+        "year": 1971,
+        "imdb": "tt0128960",
+        "original": "Belorussian Station"
+      },
+      {
+        "name": "По соображениям совести",
+        "year": 2016,
+        "imdb": "tt2119532",
+        "original": "Hacksaw Ridge"
+      },
+      {
+        "name": "Ярость",
+        "year": 2014,
+        "imdb": "tt2713180",
+        "original": "Fury"
+      },
+      {
+        "name": "Бесславные ублюдки",
+        "year": 2009,
+        "imdb": "tt0361748",
+        "original": "Inglourious Basterds"
+      },
+      {
+        "name": "Апокалипсис сегодня",
+        "year": 1979,
+        "imdb": "tt0078788",
+        "original": "Apocalypse Now"
+      },
+      {
+        "name": "Перл-Харбор",
+        "year": 2001,
+        "imdb": "tt0213149",
+        "original": "Pearl Harbor"
+      },
+      {
+        "name": "Цельнометаллическая оболочка",
+        "year": 1987,
+        "imdb": "tt0093058",
+        "original": "Full Metal Jacket"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_10",
+    "title": "Большие приключения",
+    "start": "05-21",
+    "end": "05-31",
+    "entries": [
+      {
+        "name": "Индиана Джонс: В поисках утраченного ковчега",
+        "year": 1981,
+        "imdb": "tt0082971",
+        "original": "Raiders of the Lost Ark"
+      },
+      {
+        "name": "Индиана Джонс и храм судьбы",
+        "year": 1984,
+        "imdb": "tt0087469",
+        "original": "Indiana Jones and the Temple of Doom"
+      },
+      {
+        "name": "Индиана Джонс и последний крестовый поход",
+        "year": 1989,
+        "imdb": "tt0097576",
+        "original": "Indiana Jones and the Last Crusade"
+      },
+      {
+        "name": "Пираты Карибского моря: Проклятие Чёрной жемчужины",
+        "year": 2003,
+        "imdb": "tt0325980",
+        "original": "Pirates of the Caribbean: The Curse of the Black Pearl"
+      },
+      {
+        "name": "Пираты Карибского моря: Сундук мертвеца",
+        "year": 2006,
+        "imdb": "tt0383574",
+        "original": "Pirates of the Caribbean: Dead Man's Chest"
+      },
+      {
+        "name": "Мумия",
+        "year": 1999,
+        "imdb": "tt0120616",
+        "original": "The Mummy"
+      },
+      {
+        "name": "Парк Юрского периода",
+        "year": 1993,
+        "imdb": "tt0107290",
+        "original": "Jurassic Park"
+      },
+      {
+        "name": "Затерянный мир: Парк Юрского периода",
+        "year": 1997,
+        "imdb": "tt0119567",
+        "original": "The Lost World: Jurassic Park"
+      },
+      {
+        "name": "Джуманджи",
+        "year": 1995,
+        "imdb": "tt0113497",
+        "original": "Jumanji"
+      },
+      {
+        "name": "Джуманджи: Зов джунглей",
+        "year": 2017,
+        "imdb": "tt2283362",
+        "original": "Jumanji: Welcome to the Jungle"
+      },
+      {
+        "name": "Назад в будущее",
+        "year": 1985,
+        "imdb": "tt0088763",
+        "original": "Back to the Future"
+      },
+      {
+        "name": "Сокровище нации",
+        "year": 2004,
+        "imdb": "tt0368891",
+        "original": "National Treasure"
+      },
+      {
+        "name": "Сокровище нации: Книга тайн",
+        "year": 2007,
+        "imdb": "tt0465234",
+        "original": "National Treasure: Book of Secrets"
+      },
+      {
+        "name": "Жизнь Пи",
+        "year": 2012,
+        "imdb": "tt0454876",
+        "original": "Life of Pi"
+      },
+      {
+        "name": "Кинг-Конг",
+        "year": 2005,
+        "imdb": "tt0360717",
+        "original": "King Kong"
+      },
+      {
+        "name": "Приключения Тинтина: Тайна Единорога",
+        "year": 2011,
+        "imdb": "tt0983193",
+        "original": "The Adventures of Tintin"
+      },
+      {
+        "name": "Роман с камнем",
+        "year": 1984,
+        "imdb": "tt0088011",
+        "original": "Romancing the Stone"
+      },
+      {
+        "name": "Затура: Космическое приключение",
+        "year": 2005,
+        "imdb": "tt0406375",
+        "original": "Zathura: A Space Adventure"
+      },
+      {
+        "name": "Путешествие к центру Земли",
+        "year": 2008,
+        "imdb": "tt0373051",
+        "original": "Journey to the Center of the Earth"
+      },
+      {
+        "name": "Маска Зорро",
+        "year": 1998,
+        "imdb": "tt0120746",
+        "original": "The Mask of Zorro"
+      },
+      {
+        "name": "Анчартед: На картах не значится",
+        "year": 2022,
+        "imdb": "tt1464335",
+        "original": "Uncharted"
+      },
+      {
+        "name": "Лара Крофт: Расхитительница гробниц",
+        "year": 2001,
+        "imdb": "tt0146316",
+        "original": "Lara Croft: Tomb Raider"
+      },
+      {
+        "name": "Изгой",
+        "year": 2000,
+        "imdb": "tt0162222",
+        "original": "Cast Away"
+      },
+      {
+        "name": "Вокруг света за 80 дней",
+        "year": 2004,
+        "imdb": "tt0327437",
+        "original": "Around the World in 80 Days"
+      },
+      {
+        "name": "Граф Монте-Кристо",
+        "year": 2024,
+        "imdb": "tt26446278",
+        "original": "Le Comte de Monte-Cristo"
+      },
+      {
+        "name": "Доспехи Бога",
+        "year": 1986,
+        "imdb": "tt0091431",
+        "original": "Armour of God"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_11",
+    "title": "Лето начинается",
+    "start": "06-01",
+    "end": "06-15",
+    "entries": [
+      {
+        "name": "Назови меня своим именем",
+        "year": 2017,
+        "imdb": "tt5726616",
+        "original": "Call Me by Your Name"
+      },
+      {
+        "name": "Останься со мной",
+        "year": 1986,
+        "imdb": "tt0092005",
+        "original": "Stand by Me"
+      },
+      {
+        "name": "Королевство полной луны",
+        "year": 2012,
+        "imdb": "tt1748122",
+        "original": "Moonrise Kingdom"
+      },
+      {
+        "name": "Парк культуры и отдыха",
+        "year": 2009,
+        "imdb": "tt1091722",
+        "original": "Adventureland"
+      },
+      {
+        "name": "Короли лета",
+        "year": 2013,
+        "imdb": "tt2179116",
+        "original": "The Kings of Summer"
+      },
+      {
+        "name": "Лука",
+        "year": 2021,
+        "imdb": "tt12801262",
+        "original": "Luca"
+      },
+      {
+        "name": "Под кайфом и в смятении",
+        "year": 1993,
+        "imdb": "tt0106677",
+        "original": "Dazed and Confused"
+      },
+      {
+        "name": "Проект «Флорида»",
+        "year": 2017,
+        "imdb": "tt5649144",
+        "original": "The Florida Project"
+      },
+      {
+        "name": "Песочница",
+        "year": 1993,
+        "imdb": "tt0108037",
+        "original": "The Sandlot"
+      },
+      {
+        "name": "Дорога, дорога домой",
+        "year": 2013,
+        "imdb": "tt1727388",
+        "original": "The Way Way Back"
+      },
+      {
+        "name": "Ловушка для родителей",
+        "year": 1998,
+        "imdb": "tt0120783",
+        "original": "The Parent Trap"
+      },
+      {
+        "name": "Дети шпионов",
+        "year": 2001,
+        "imdb": "tt0227538",
+        "original": "Spy Kids"
+      },
+      {
+        "name": "Моё лето любви",
+        "year": 2004,
+        "imdb": "tt0382189",
+        "original": "My Summer of Love"
+      },
+      {
+        "name": "Жаркие летние ночи",
+        "year": 2017,
+        "imdb": "tt3416536",
+        "original": "Hot Summer Nights"
+      },
+      {
+        "name": "Солнце моё",
+        "year": 2022,
+        "imdb": "tt19770238",
+        "original": "Aftersun"
+      },
+      {
+        "name": "Американский пирог 2",
+        "year": 2001,
+        "imdb": "tt0252866",
+        "original": "American Pie 2"
+      },
+      {
+        "name": "Грязные танцы",
+        "year": 1987,
+        "imdb": "tt0092890",
+        "original": "Dirty Dancing"
+      },
+      {
+        "name": "50 первых поцелуев",
+        "year": 2004,
+        "imdb": "tt0343660",
+        "original": "50 First Dates"
+      },
+      {
+        "name": "Притворись моей женой",
+        "year": 2011,
+        "imdb": "tt1564367",
+        "original": "Just Go with It"
+      },
+      {
+        "name": "Семейка Миллеров",
+        "year": 2013,
+        "imdb": "tt1723121",
+        "original": "We're the Millers"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_12",
+    "title": "Акулы, океаны и глубины",
+    "start": "06-16",
+    "end": "06-30",
+    "entries": [
+      {
+        "name": "Челюсти",
+        "year": 1975,
+        "imdb": "tt0073195",
+        "original": "Jaws"
+      },
+      {
+        "name": "Глубокое синее море",
+        "year": 1999,
+        "imdb": "tt0149261",
+        "original": "Deep Blue Sea"
+      },
+      {
+        "name": "Мег: Монстр глубины",
+        "year": 2018,
+        "imdb": "tt4779682",
+        "original": "The Meg"
+      },
+      {
+        "name": "Отмель",
+        "year": 2016,
+        "imdb": "tt4052882",
+        "original": "The Shallows"
+      },
+      {
+        "name": "Во власти стихии",
+        "year": 2018,
+        "imdb": "tt6306064",
+        "original": "Adrift"
+      },
+      {
+        "name": "В сердце моря",
+        "year": 2015,
+        "imdb": "tt1390411",
+        "original": "In the Heart of the Sea"
+      },
+      {
+        "name": "Идеальный шторм",
+        "year": 2000,
+        "imdb": "tt0177971",
+        "original": "The Perfect Storm"
+      },
+      {
+        "name": "Бездна",
+        "year": 1989,
+        "imdb": "tt0096754",
+        "original": "The Abyss"
+      },
+      {
+        "name": "Под водой",
+        "year": 2020,
+        "imdb": "tt5774060",
+        "original": "Underwater"
+      },
+      {
+        "name": "Подводная лодка",
+        "year": 1981,
+        "imdb": "tt0082096",
+        "original": "Das Boot"
+      },
+      {
+        "name": "Открытое море",
+        "year": 2003,
+        "imdb": "tt0374102",
+        "original": "Open Water"
+      },
+      {
+        "name": "В поисках Немо",
+        "year": 2003,
+        "imdb": "tt0266543",
+        "original": "Finding Nemo"
+      },
+      {
+        "name": "В поисках Дори",
+        "year": 2016,
+        "imdb": "tt2277860",
+        "original": "Finding Dory"
+      },
+      {
+        "name": "Кон-Тики",
+        "year": 2012,
+        "imdb": "tt1613750",
+        "original": "Kon-Tiki"
+      },
+      {
+        "name": "Капитан Филлипс",
+        "year": 2013,
+        "imdb": "tt1535109",
+        "original": "Captain Phillips"
+      },
+      {
+        "name": "47 метров",
+        "year": 2017,
+        "imdb": "tt2932536",
+        "original": "47 Meters Down"
+      },
+      {
+        "name": "Водный мир",
+        "year": 1995,
+        "imdb": "tt0114898",
+        "original": "Waterworld"
+      },
+      {
+        "name": "Сфера",
+        "year": 1998,
+        "imdb": "tt0120184",
+        "original": "Sphere"
+      },
+      {
+        "name": "Жизнь Пи",
+        "year": 2012,
+        "imdb": "tt0454876",
+        "original": "Life of Pi"
+      },
+      {
+        "name": "Подводная братва",
+        "year": 2004,
+        "imdb": "tt0307453",
+        "original": "Shark Tale"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_13",
+    "title": "Дорога зовёт",
+    "start": "07-21",
+    "end": "07-31",
+    "entries": [
+      {
+        "name": "В диких условиях",
+        "year": 2007,
+        "imdb": "tt0758758",
+        "original": "Into the Wild"
+      },
+      {
+        "name": "Зелёная книга",
+        "year": 2018,
+        "imdb": "tt6966692",
+        "original": "Green Book"
+      },
+      {
+        "name": "Дневники мотоциклиста",
+        "year": 2004,
+        "imdb": "tt0318462",
+        "original": "The Motorcycle Diaries"
+      },
+      {
+        "name": "Поезд на Дарджилинг",
+        "year": 2007,
+        "imdb": "tt0838221",
+        "original": "The Darjeeling Limited"
+      },
+      {
+        "name": "Евротур",
+        "year": 2004,
+        "imdb": "tt0356150",
+        "original": "EuroTrip"
+      },
+      {
+        "name": "Тельма и Луиза",
+        "year": 1991,
+        "imdb": "tt0103074",
+        "original": "Thelma & Louise"
+      },
+      {
+        "name": "Впритык",
+        "year": 2010,
+        "imdb": "tt1231583",
+        "original": "Due Date"
+      },
+      {
+        "name": "Путь",
+        "year": 2010,
+        "imdb": "tt1441912",
+        "original": "The Way"
+      },
+      {
+        "name": "Трасса 60",
+        "year": 2002,
+        "imdb": "tt0165832",
+        "original": "Interstate 60"
+      },
+      {
+        "name": "Париж, Техас",
+        "year": 1984,
+        "imdb": "tt0087884",
+        "original": "Paris, Texas"
+      },
+      {
+        "name": "Простая история",
+        "year": 1999,
+        "imdb": "tt0166896",
+        "original": "The Straight Story"
+      },
+      {
+        "name": "На обочине",
+        "year": 2004,
+        "imdb": "tt0375063",
+        "original": "Sideways"
+      },
+      {
+        "name": "Сексдрайв",
+        "year": 2008,
+        "imdb": "tt1135985",
+        "original": "Sex Drive"
+      },
+      {
+        "name": "Всё путём",
+        "year": 2009,
+        "imdb": "tt0780511",
+        "original": "Everybody's Fine"
+      },
+      {
+        "name": "Небраска",
+        "year": 2013,
+        "imdb": "tt1821549",
+        "original": "Nebraska"
+      },
+      {
+        "name": "Тупой и еще тупее",
+        "year": 1994,
+        "imdb": "tt0109686",
+        "original": "Dumb and Dumber"
+      },
+      {
+        "name": "Крысиные бега",
+        "year": 2001,
+        "imdb": "tt0250687",
+        "original": "Rat Race"
+      },
+      {
+        "name": "Пол: Секретный материальчик",
+        "year": 2011,
+        "imdb": "tt1092026",
+        "original": "Paul"
+      },
+      {
+        "name": "Достучаться до небес",
+        "year": 1997,
+        "imdb": "tt0119472",
+        "original": "Knockin' on Heaven's Door"
+      },
+      {
+        "name": "Поездка в Америку",
+        "year": 1988,
+        "imdb": "tt0094898",
+        "original": "Coming to America"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_14",
+    "title": "Последние дни лета",
+    "start": "08-21",
+    "end": "08-31",
+    "entries": [
+      {
+        "name": "Пляж",
+        "year": 2000,
+        "imdb": "tt0163978",
+        "original": "The Beach"
+      },
+      {
+        "name": "Почти знаменит",
+        "year": 2000,
+        "imdb": "tt0181875",
+        "original": "Almost Famous"
+      },
+      {
+        "name": "Вики Кристина Барселона",
+        "year": 2008,
+        "imdb": "tt0497465",
+        "original": "Vicky Cristina Barcelona"
+      },
+      {
+        "name": "Малышка на миллион",
+        "year": 2004,
+        "imdb": "tt0405159",
+        "original": "Million Dollar Baby"
+      },
+      {
+        "name": "До встречи с тобой",
+        "year": 2016,
+        "imdb": "tt2674426",
+        "original": "Me Before You"
+      },
+      {
+        "name": "Виноваты звёзды",
+        "year": 2014,
+        "imdb": "tt2582846",
+        "original": "The Fault in Our Stars"
+      },
+      {
+        "name": "Лето 85",
+        "year": 2020,
+        "imdb": "tt10457128",
+        "original": "Summer of 85"
+      },
+      {
+        "name": "Лето",
+        "year": 2018,
+        "imdb": "tt7342838",
+        "original": "Leto"
+      },
+      {
+        "name": "Талантливый мистер Рипли",
+        "year": 1999,
+        "imdb": "tt0134119",
+        "original": "The Talented Mr. Ripley"
+      },
+      {
+        "name": "Мамма MIA!",
+        "year": 2008,
+        "imdb": "tt0795421",
+        "original": "Mamma Mia!"
+      },
+      {
+        "name": "Страна садов",
+        "year": 2004,
+        "imdb": "tt0333766",
+        "original": "Garden State"
+      },
+      {
+        "name": "Однажды",
+        "year": 2007,
+        "imdb": "tt0907657",
+        "original": "Once"
+      },
+      {
+        "name": "Перед полуночью",
+        "year": 2013,
+        "imdb": "tt2209418",
+        "original": "Before Midnight"
+      },
+      {
+        "name": "Полночное солнце",
+        "year": 2018,
+        "imdb": "tt4799066",
+        "original": "Midnight Sun"
+      },
+      {
+        "name": "Однажды в… Голливуде",
+        "year": 2019,
+        "imdb": "tt7131622",
+        "original": "Once Upon a Time in Hollywood"
+      },
+      {
+        "name": "Великий Гэтсби",
+        "year": 2013,
+        "imdb": "tt1343092",
+        "original": "The Great Gatsby"
+      },
+      {
+        "name": "Три метра над уровнем неба",
+        "year": 2010,
+        "imdb": "tt1648216",
+        "original": "Tres metros sobre el cielo"
+      },
+      {
+        "name": "Дневник памяти",
+        "year": 2004,
+        "imdb": "tt0332280",
+        "original": "The Notebook"
+      },
+      {
+        "name": "Легенды осени",
+        "year": 1994,
+        "imdb": "tt0110322",
+        "original": "Legends of the Fall"
+      },
+      {
+        "name": "Коктейль",
+        "year": 1988,
+        "imdb": "tt0094889",
+        "original": "Cocktail"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_15",
+    "title": "Снова в школу",
+    "start": "09-01",
+    "end": "09-15",
+    "entries": [
+      {
+        "name": "Общество мёртвых поэтов",
+        "year": 1989,
+        "imdb": "tt0097165",
+        "original": "Dead Poets Society"
+      },
+      {
+        "name": "Умница Уилл Хантинг",
+        "year": 1997,
+        "imdb": "tt0119217",
+        "original": "Good Will Hunting"
+      },
+      {
+        "name": "Одержимость",
+        "year": 2014,
+        "imdb": "tt2582802",
+        "original": "Whiplash"
+      },
+      {
+        "name": "Гарри Поттер и философский камень",
+        "year": 2001,
+        "imdb": "tt0241527",
+        "original": "Harry Potter and the Philosopher's Stone"
+      },
+      {
+        "name": "Гарри Поттер и Тайная комната",
+        "year": 2002,
+        "imdb": "tt0295297",
+        "original": "Harry Potter and the Chamber of Secrets"
+      },
+      {
+        "name": "Гарри Поттер и узник Азкабана",
+        "year": 2004,
+        "imdb": "tt0304141",
+        "original": "Harry Potter and the Prisoner of Azkaban"
+      },
+      {
+        "name": "Клуб «Завтрак»",
+        "year": 1985,
+        "imdb": "tt0088847",
+        "original": "The Breakfast Club"
+      },
+      {
+        "name": "Академия Рашмор",
+        "year": 1998,
+        "imdb": "tt0128445",
+        "original": "Rushmore"
+      },
+      {
+        "name": "Школа рока",
+        "year": 2003,
+        "imdb": "tt0332379",
+        "original": "School of Rock"
+      },
+      {
+        "name": "Улыбка Моны Лизы",
+        "year": 2003,
+        "imdb": "tt0304415",
+        "original": "Mona Lisa Smile"
+      },
+      {
+        "name": "Оставленные",
+        "year": 2023,
+        "imdb": "tt14849194",
+        "original": "The Holdovers"
+      },
+      {
+        "name": "Учитель на замену",
+        "year": 2011,
+        "imdb": "tt1683526",
+        "original": "Detachment"
+      },
+      {
+        "name": "Суперперцы",
+        "year": 2007,
+        "imdb": "tt0829482",
+        "original": "Superbad"
+      },
+      {
+        "name": "Три идиота",
+        "year": 2009,
+        "imdb": "tt1187043",
+        "original": "3 Idiots"
+      },
+      {
+        "name": "Хорошо быть тихоней",
+        "year": 2012,
+        "imdb": "tt1659337",
+        "original": "The Perks of Being a Wallflower"
+      },
+      {
+        "name": "Человек, который познал бесконечность",
+        "year": 2015,
+        "imdb": "tt0787524",
+        "original": "The Man Who Knew Infinity"
+      },
+      {
+        "name": "Леди Бёрд",
+        "year": 2017,
+        "imdb": "tt4925292",
+        "original": "Lady Bird"
+      },
+      {
+        "name": "10 причин моей ненависти",
+        "year": 1999,
+        "imdb": "tt0147800",
+        "original": "10 Things I Hate About You"
+      },
+      {
+        "name": "Блондинка в законе",
+        "year": 2001,
+        "imdb": "tt0250494",
+        "original": "Legally Blonde"
+      },
+      {
+        "name": "Мачо и ботан",
+        "year": 2012,
+        "imdb": "tt1232829",
+        "original": "21 Jump Street"
+      },
+      {
+        "name": "Король вечеринок",
+        "year": 2002,
+        "imdb": "tt0283111",
+        "original": "Van Wilder"
+      },
+      {
+        "name": "Университет монстров",
+        "year": 2013,
+        "imdb": "tt1453405",
+        "original": "Monsters University"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_16",
+    "title": "Осенний уют",
+    "start": "09-16",
+    "end": "09-30",
+    "entries": [
+      {
+        "name": "Когда Гарри встретил Салли",
+        "year": 1989,
+        "imdb": "tt0098635",
+        "original": "When Harry Met Sally..."
+      },
+      {
+        "name": "Вам письмо",
+        "year": 1998,
+        "imdb": "tt0128853",
+        "original": "You've Got Mail"
+      },
+      {
+        "name": "Неспящие в Сиэтле",
+        "year": 1993,
+        "imdb": "tt0108160",
+        "original": "Sleepless in Seattle"
+      },
+      {
+        "name": "Практическая магия",
+        "year": 1998,
+        "imdb": "tt0120791",
+        "original": "Practical Magic"
+      },
+      {
+        "name": "Дом у озера",
+        "year": 2006,
+        "imdb": "tt0410297",
+        "original": "The Lake House"
+      },
+      {
+        "name": "Маленькие женщины",
+        "year": 2019,
+        "imdb": "tt3281548",
+        "original": "Little Women"
+      },
+      {
+        "name": "Осень в Нью-Йорке",
+        "year": 2000,
+        "imdb": "tt0174480",
+        "original": "Autumn in New York"
+      },
+      {
+        "name": "Найти Форрестера",
+        "year": 2000,
+        "imdb": "tt0181536",
+        "original": "Finding Forrester"
+      },
+      {
+        "name": "Семейка Тененбаум",
+        "year": 2001,
+        "imdb": "tt0265666",
+        "original": "The Royal Tenenbaums"
+      },
+      {
+        "name": "Фантастический мистер Фокс",
+        "year": 2009,
+        "imdb": "tt0432283",
+        "original": "Fantastic Mr. Fox"
+      },
+      {
+        "name": "Легенды осени",
+        "year": 1994,
+        "imdb": "tt0110322",
+        "original": "Legends of the Fall"
+      },
+      {
+        "name": "Сладкий ноябрь",
+        "year": 2001,
+        "imdb": "tt0230838",
+        "original": "Sweet November"
+      },
+      {
+        "name": "Век Адалин",
+        "year": 2015,
+        "imdb": "tt1655441",
+        "original": "The Age of Adaline"
+      },
+      {
+        "name": "Тайна Коко",
+        "year": 2017,
+        "imdb": "tt2380307",
+        "original": "Coco"
+      },
+      {
+        "name": "Достать ножи",
+        "year": 2019,
+        "imdb": "tt8946378",
+        "original": "Knives Out"
+      },
+      {
+        "name": "Гордость и предубеждение",
+        "year": 2005,
+        "imdb": "tt0414387",
+        "original": "Pride & Prejudice"
+      },
+      {
+        "name": "Отель «Гранд Будапешт»",
+        "year": 2014,
+        "imdb": "tt2278388",
+        "original": "The Grand Budapest Hotel"
+      },
+      {
+        "name": "Дождливый день в Нью-Йорке",
+        "year": 2019,
+        "imdb": "tt7139936",
+        "original": "A Rainy Day in New York"
+      },
+      {
+        "name": "Кейт и Лео",
+        "year": 2001,
+        "imdb": "tt0035423",
+        "original": "Kate & Leopold"
+      },
+      {
+        "name": "Интуиция",
+        "year": 2001,
+        "imdb": "tt0240890",
+        "original": "Serendipity"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_17",
+    "title": "Готические истории",
+    "start": "10-16",
+    "end": "10-31",
+    "entries": [
+      {
+        "name": "Сонная Лощина",
+        "year": 1999,
+        "imdb": "tt0162661",
+        "original": "Sleepy Hollow"
+      },
+      {
+        "name": "Семейка Аддамс",
+        "year": 1991,
+        "imdb": "tt0101272",
+        "original": "The Addams Family"
+      },
+      {
+        "name": "Ценности семейки Аддамс",
+        "year": 1993,
+        "imdb": "tt0106220",
+        "original": "Addams Family Values"
+      },
+      {
+        "name": "Дракула",
+        "year": 1992,
+        "imdb": "tt0103874",
+        "original": "Bram Stoker's Dracula"
+      },
+      {
+        "name": "Франкенштейн Мэри Шелли",
+        "year": 1994,
+        "imdb": "tt0109836",
+        "original": "Mary Shelley's Frankenstein"
+      },
+      {
+        "name": "Труп невесты",
+        "year": 2005,
+        "imdb": "tt0121164",
+        "original": "Corpse Bride"
+      },
+      {
+        "name": "Мрачные тени",
+        "year": 2012,
+        "imdb": "tt1077368",
+        "original": "Dark Shadows"
+      },
+      {
+        "name": "Ван Хельсинг",
+        "year": 2004,
+        "imdb": "tt0338526",
+        "original": "Van Helsing"
+      },
+      {
+        "name": "Багровый пик",
+        "year": 2015,
+        "imdb": "tt2554274",
+        "original": "Crimson Peak"
+      },
+      {
+        "name": "Эдвард Руки-ножницы",
+        "year": 1990,
+        "imdb": "tt0099487",
+        "original": "Edward Scissorhands"
+      },
+      {
+        "name": "Битлджус",
+        "year": 1988,
+        "imdb": "tt0094721",
+        "original": "Beetlejuice"
+      },
+      {
+        "name": "Битлджус Битлджус",
+        "year": 2024,
+        "imdb": "tt2049403",
+        "original": "Beetlejuice Beetlejuice"
+      },
+      {
+        "name": "Интервью с вампиром",
+        "year": 1994,
+        "imdb": "tt0110148",
+        "original": "Interview with the Vampire"
+      },
+      {
+        "name": "Ворон",
+        "year": 1994,
+        "imdb": "tt0109506",
+        "original": "The Crow"
+      },
+      {
+        "name": "Другие",
+        "year": 2001,
+        "imdb": "tt0230600",
+        "original": "The Others"
+      },
+      {
+        "name": "Франкенвини",
+        "year": 2012,
+        "imdb": "tt1142977",
+        "original": "Frankenweenie"
+      },
+      {
+        "name": "Кошмар перед Рождеством",
+        "year": 1993,
+        "imdb": "tt0107688",
+        "original": "The Nightmare Before Christmas"
+      },
+      {
+        "name": "Фокус-покус",
+        "year": 1993,
+        "imdb": "tt0107120",
+        "original": "Hocus Pocus"
+      },
+      {
+        "name": "Каспер",
+        "year": 1995,
+        "imdb": "tt0112642",
+        "original": "Casper"
+      },
+      {
+        "name": "Суини Тодд, демон-парикмахер с Флит-стрит",
+        "year": 2007,
+        "imdb": "tt0408236",
+        "original": "Sweeney Todd: The Demon Barber of Fleet Street"
+      },
+      {
+        "name": "Парфюмер: История одного убийцы",
+        "year": 2006,
+        "imdb": "tt0396171",
+        "original": "Perfume: The Story of a Murderer"
+      },
+      {
+        "name": "Дракула",
+        "year": 2014,
+        "imdb": "tt0829150",
+        "original": "Dracula Untold"
+      },
+      {
+        "name": "Константин: Повелитель тьмы",
+        "year": 2005,
+        "imdb": "tt0360486",
+        "original": "Constantine"
+      },
+      {
+        "name": "Франкенштейн",
+        "year": 2025,
+        "imdb": "tt1312221",
+        "original": "Frankenstein"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_18",
+    "title": "Мрачные истории",
+    "start": "11-16",
+    "end": "11-30",
+    "entries": [
+      {
+        "name": "Семь",
+        "year": 1995,
+        "imdb": "tt0114369",
+        "original": "Se7en"
+      },
+      {
+        "name": "Зодиак",
+        "year": 2007,
+        "imdb": "tt0443706",
+        "original": "Zodiac"
+      },
+      {
+        "name": "Пленницы",
+        "year": 2013,
+        "imdb": "tt1392214",
+        "original": "Prisoners"
+      },
+      {
+        "name": "Остров проклятых",
+        "year": 2010,
+        "imdb": "tt1130884",
+        "original": "Shutter Island"
+      },
+      {
+        "name": "Город грехов",
+        "year": 2005,
+        "imdb": "tt0401792",
+        "original": "Sin City"
+      },
+      {
+        "name": "Стрингер",
+        "year": 2014,
+        "imdb": "tt2872718",
+        "original": "Nightcrawler"
+      },
+      {
+        "name": "Молчание ягнят",
+        "year": 1991,
+        "imdb": "tt0102926",
+        "original": "The Silence of the Lambs"
+      },
+      {
+        "name": "Красный дракон",
+        "year": 2002,
+        "imdb": "tt0289765",
+        "original": "Red Dragon"
+      },
+      {
+        "name": "Подозрительные лица",
+        "year": 1995,
+        "imdb": "tt0114814",
+        "original": "The Usual Suspects"
+      },
+      {
+        "name": "Бегущий по лезвию",
+        "year": 1982,
+        "imdb": "tt0083658",
+        "original": "Blade Runner"
+      },
+      {
+        "name": "Бегущий по лезвию 2049",
+        "year": 2017,
+        "imdb": "tt1856101",
+        "original": "Blade Runner 2049"
+      },
+      {
+        "name": "Драйв",
+        "year": 2011,
+        "imdb": "tt0780504",
+        "original": "Drive"
+      },
+      {
+        "name": "Секреты Лос-Анджелеса",
+        "year": 1997,
+        "imdb": "tt0119488",
+        "original": "L.A. Confidential"
+      },
+      {
+        "name": "Бессонница",
+        "year": 2002,
+        "imdb": "tt0278504",
+        "original": "Insomnia"
+      },
+      {
+        "name": "Таинственная река",
+        "year": 2003,
+        "imdb": "tt0327056",
+        "original": "Mystic River"
+      },
+      {
+        "name": "Исчезнувшая",
+        "year": 2014,
+        "imdb": "tt2267998",
+        "original": "Gone Girl"
+      },
+      {
+        "name": "Подарок",
+        "year": 2015,
+        "imdb": "tt4178092",
+        "original": "The Gift"
+      },
+      {
+        "name": "Старикам тут не место",
+        "year": 2007,
+        "imdb": "tt0477348",
+        "original": "No Country for Old Men"
+      },
+      {
+        "name": "Ветреная река",
+        "year": 2017,
+        "imdb": "tt5362988",
+        "original": "Wind River"
+      },
+      {
+        "name": "Девушка с татуировкой дракона",
+        "year": 2011,
+        "imdb": "tt1568346",
+        "original": "The Girl with the Dragon Tattoo"
+      },
+      {
+        "name": "Бойцовский клуб",
+        "year": 1999,
+        "imdb": "tt0137523",
+        "original": "Fight Club"
+      },
+      {
+        "name": "Адвокат дьявола",
+        "year": 1997,
+        "imdb": "tt0118971",
+        "original": "The Devil's Advocate"
+      },
+      {
+        "name": "Тренировочный день",
+        "year": 2001,
+        "imdb": "tt0139654",
+        "original": "Training Day"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_19",
+    "title": "Волшебные миры",
+    "start": "12-01",
+    "end": "12-15",
+    "entries": [
+      {
+        "name": "Гарри Поттер и узник Азкабана",
+        "year": 2004,
+        "imdb": "tt0304141",
+        "original": "Harry Potter and the Prisoner of Azkaban"
+      },
+      {
+        "name": "Гарри Поттер и Кубок огня",
+        "year": 2005,
+        "imdb": "tt0330373",
+        "original": "Harry Potter and the Goblet of Fire"
+      },
+      {
+        "name": "Гарри Поттер и Орден Феникса",
+        "year": 2007,
+        "imdb": "tt0373889",
+        "original": "Harry Potter and the Order of the Phoenix"
+      },
+      {
+        "name": "Гарри Поттер и Принц-полукровка",
+        "year": 2009,
+        "imdb": "tt0417741",
+        "original": "Harry Potter and the Half-Blood Prince"
+      },
+      {
+        "name": "Гарри Поттер и Дары Смерти: Часть 1",
+        "year": 2010,
+        "imdb": "tt0926084",
+        "original": "Harry Potter and the Deathly Hallows: Part 1"
+      },
+      {
+        "name": "Гарри Поттер и Дары Смерти: Часть 2",
+        "year": 2011,
+        "imdb": "tt1201607",
+        "original": "Harry Potter and the Deathly Hallows: Part 2"
+      },
+      {
+        "name": "Фантастические твари и где они обитают",
+        "year": 2016,
+        "imdb": "tt3183660",
+        "original": "Fantastic Beasts and Where to Find Them"
+      },
+      {
+        "name": "Властелин колец: Братство кольца",
+        "year": 2001,
+        "imdb": "tt0120737",
+        "original": "The Lord of the Rings: The Fellowship of the Ring"
+      },
+      {
+        "name": "Властелин колец: Две крепости",
+        "year": 2002,
+        "imdb": "tt0167261",
+        "original": "The Lord of the Rings: The Two Towers"
+      },
+      {
+        "name": "Властелин колец: Возвращение короля",
+        "year": 2003,
+        "imdb": "tt0167260",
+        "original": "The Lord of the Rings: The Return of the King"
+      },
+      {
+        "name": "Хоббит: Нежданное путешествие",
+        "year": 2012,
+        "imdb": "tt0903624",
+        "original": "The Hobbit: An Unexpected Journey"
+      },
+      {
+        "name": "Хоббит: Пустошь Смауга",
+        "year": 2013,
+        "imdb": "tt1170358",
+        "original": "The Hobbit: The Desolation of Smaug"
+      },
+      {
+        "name": "Хроники Нарнии: Лев, колдунья и волшебный шкаф",
+        "year": 2005,
+        "imdb": "tt0363771",
+        "original": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe"
+      },
+      {
+        "name": "Звёздная пыль",
+        "year": 2007,
+        "imdb": "tt0486655",
+        "original": "Stardust"
+      },
+      {
+        "name": "Золотой компас",
+        "year": 2007,
+        "imdb": "tt0385752",
+        "original": "The Golden Compass"
+      },
+      {
+        "name": "Лабиринт Фавна",
+        "year": 2006,
+        "imdb": "tt0457430",
+        "original": "Pan's Labyrinth"
+      },
+      {
+        "name": "Бесконечная история",
+        "year": 1984,
+        "imdb": "tt0088323",
+        "original": "The NeverEnding Story"
+      },
+      {
+        "name": "Принцесса-невеста",
+        "year": 1987,
+        "imdb": "tt0093779",
+        "original": "The Princess Bride"
+      },
+      {
+        "name": "Чернильное сердце",
+        "year": 2008,
+        "imdb": "tt0494238",
+        "original": "Inkheart"
+      },
+      {
+        "name": "Алиса в Стране чудес",
+        "year": 2010,
+        "imdb": "tt1014759",
+        "original": "Alice in Wonderland"
+      },
+      {
+        "name": "Малефисента",
+        "year": 2014,
+        "imdb": "tt1587310",
+        "original": "Maleficent"
+      },
+      {
+        "name": "Ученик чародея",
+        "year": 2010,
+        "imdb": "tt0963966",
+        "original": "The Sorcerer's Apprentice"
+      },
+      {
+        "name": "Зачарованная",
+        "year": 2007,
+        "imdb": "tt0461770",
+        "original": "Enchanted"
+      },
+      {
+        "name": "Оз: Великий и Ужасный",
+        "year": 2013,
+        "imdb": "tt1623205",
+        "original": "Oz the Great and Powerful"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_20",
+    "title": "Рождественские истории",
+    "start": "12-10",
+    "end": "12-31",
+    "entries": [
+      {
+        "name": "Один дома",
+        "year": 1990,
+        "imdb": "tt0099785",
+        "original": "Home Alone"
+      },
+      {
+        "name": "Один дома 2: Затерянный в Нью-Йорке",
+        "year": 1992,
+        "imdb": "tt0104431",
+        "original": "Home Alone 2: Lost in New York"
+      },
+      {
+        "name": "Реальная любовь",
+        "year": 2003,
+        "imdb": "tt0314331",
+        "original": "Love Actually"
+      },
+      {
+        "name": "Отпуск по обмену",
+        "year": 2006,
+        "imdb": "tt0457939",
+        "original": "The Holiday"
+      },
+      {
+        "name": "Крепкий орешек",
+        "year": 1988,
+        "imdb": "tt0095016",
+        "original": "Die Hard"
+      },
+      {
+        "name": "Крепкий орешек 2",
+        "year": 1990,
+        "imdb": "tt0099423",
+        "original": "Die Hard 2"
+      },
+      {
+        "name": "Клаус",
+        "year": 2019,
+        "imdb": "tt4729430",
+        "original": "Klaus"
+      },
+      {
+        "name": "Полярный экспресс",
+        "year": 2004,
+        "imdb": "tt0338348",
+        "original": "The Polar Express"
+      },
+      {
+        "name": "Эльф",
+        "year": 2003,
+        "imdb": "tt0319343",
+        "original": "Elf"
+      },
+      {
+        "name": "Эта замечательная жизнь",
+        "year": 1946,
+        "imdb": "tt0038650",
+        "original": "It's a Wonderful Life"
+      },
+      {
+        "name": "Гринч — похититель Рождества",
+        "year": 2000,
+        "imdb": "tt0170016",
+        "original": "How the Grinch Stole Christmas"
+      },
+      {
+        "name": "Рождественские каникулы",
+        "year": 1989,
+        "imdb": "tt0097958",
+        "original": "National Lampoon's Christmas Vacation"
+      },
+      {
+        "name": "Плохой Санта",
+        "year": 2003,
+        "imdb": "tt0307987",
+        "original": "Bad Santa"
+      },
+      {
+        "name": "Рождество с неудачниками",
+        "year": 2004,
+        "imdb": "tt0388419",
+        "original": "Christmas with the Kranks"
+      },
+      {
+        "name": "Рождественская история",
+        "year": 2009,
+        "imdb": "tt1067106",
+        "original": "A Christmas Carol"
+      },
+      {
+        "name": "Рождество на двоих",
+        "year": 2019,
+        "imdb": "tt8623904",
+        "original": "Last Christmas"
+      },
+      {
+        "name": "Подарок на Рождество",
+        "year": 1996,
+        "imdb": "tt0116705",
+        "original": "Jingle All the Way"
+      },
+      {
+        "name": "Семьянин",
+        "year": 2000,
+        "imdb": "tt0218967",
+        "original": "The Family Man"
+      },
+      {
+        "name": "Пережить Рождество",
+        "year": 2004,
+        "imdb": "tt0252028",
+        "original": "Surviving Christmas"
+      },
+      {
+        "name": "Пока ты спал",
+        "year": 1995,
+        "imdb": "tt0114924",
+        "original": "While You Were Sleeping"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_21",
+    "title": "Начать с чистого листа",
+    "start": "01-15",
+    "end": "01-25",
+    "entries": [
+      {
+        "name": "Невероятная жизнь Уолтера Митти",
+        "year": 2013,
+        "imdb": "tt0359950",
+        "original": "The Secret Life of Walter Mitty"
+      },
+      {
+        "name": "Всегда говори «Да»",
+        "year": 2008,
+        "imdb": "tt1068680",
+        "original": "Yes Man"
+      },
+      {
+        "name": "День сурка",
+        "year": 1993,
+        "imdb": "tt0107048",
+        "original": "Groundhog Day"
+      },
+      {
+        "name": "Терминал",
+        "year": 2004,
+        "imdb": "tt0362227",
+        "original": "The Terminal"
+      },
+      {
+        "name": "В погоне за счастьем",
+        "year": 2006,
+        "imdb": "tt0454921",
+        "original": "The Pursuit of Happyness"
+      },
+      {
+        "name": "1+1",
+        "year": 2011,
+        "imdb": "tt1675434",
+        "original": "Intouchables"
+      },
+      {
+        "name": "Пока не сыграл в ящик",
+        "year": 2007,
+        "imdb": "tt0825232",
+        "original": "The Bucket List"
+      },
+      {
+        "name": "Ешь, молись, люби",
+        "year": 2010,
+        "imdb": "tt0879870",
+        "original": "Eat Pray Love"
+      },
+      {
+        "name": "Шеф Адам Джонс",
+        "year": 2015,
+        "imdb": "tt2503944",
+        "original": "Burnt"
+      },
+      {
+        "name": "Повар на колесах",
+        "year": 2014,
+        "imdb": "tt2883512",
+        "original": "Chef"
+      },
+      {
+        "name": "Стажер",
+        "year": 2015,
+        "imdb": "tt2361509",
+        "original": "The Intern"
+      },
+      {
+        "name": "Джерри Магуайер",
+        "year": 1996,
+        "imdb": "tt0116695",
+        "original": "Jerry Maguire"
+      },
+      {
+        "name": "Умница Уилл Хантинг",
+        "year": 1997,
+        "imdb": "tt0119217",
+        "original": "Good Will Hunting"
+      },
+      {
+        "name": "Шоу Трумана",
+        "year": 1998,
+        "imdb": "tt0120382",
+        "original": "The Truman Show"
+      },
+      {
+        "name": "Красота по-американски",
+        "year": 1999,
+        "imdb": "tt0169547",
+        "original": "American Beauty"
+      },
+      {
+        "name": "Дикая",
+        "year": 2014,
+        "imdb": "tt2305051",
+        "original": "Wild"
+      },
+      {
+        "name": "Хороший год",
+        "year": 2006,
+        "imdb": "tt0401445",
+        "original": "A Good Year"
+      },
+      {
+        "name": "Невероятный мир глазами Энцо",
+        "year": 2019,
+        "imdb": "tt1478839",
+        "original": "The Art of Racing in the Rain"
+      },
+      {
+        "name": "Душа",
+        "year": 2020,
+        "imdb": "tt2948372",
+        "original": "Soul"
+      },
+      {
+        "name": "Бойфренд из будущего",
+        "year": 2013,
+        "imdb": "tt2194499",
+        "original": "About Time"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_22",
+    "title": "Культовые боевики",
+    "start": "02-17",
+    "end": "02-29",
+    "entries": [
+      {
+        "name": "Терминатор 2: Судный день",
+        "year": 1991,
+        "imdb": "tt0103064",
+        "original": "Terminator 2: Judgment Day"
+      },
+      {
+        "name": "Хищник",
+        "year": 1987,
+        "imdb": "tt0093773",
+        "original": "Predator"
+      },
+      {
+        "name": "Коммандо",
+        "year": 1985,
+        "imdb": "tt0088944",
+        "original": "Commando"
+      },
+      {
+        "name": "Рэмбо: Первая кровь",
+        "year": 1982,
+        "imdb": "tt0083944",
+        "original": "First Blood"
+      },
+      {
+        "name": "Крепкий орешек",
+        "year": 1988,
+        "imdb": "tt0095016",
+        "original": "Die Hard"
+      },
+      {
+        "name": "Смертельное оружие",
+        "year": 1987,
+        "imdb": "tt0093409",
+        "original": "Lethal Weapon"
+      },
+      {
+        "name": "Универсальный солдат",
+        "year": 1992,
+        "imdb": "tt0105698",
+        "original": "Universal Soldier"
+      },
+      {
+        "name": "Кровавый спорт",
+        "year": 1988,
+        "imdb": "tt0092675",
+        "original": "Bloodsport"
+      },
+      {
+        "name": "Разрушитель",
+        "year": 1993,
+        "imdb": "tt0106697",
+        "original": "Demolition Man"
+      },
+      {
+        "name": "В осаде",
+        "year": 1992,
+        "imdb": "tt0105690",
+        "original": "Under Siege"
+      },
+      {
+        "name": "Скорость",
+        "year": 1994,
+        "imdb": "tt0111257",
+        "original": "Speed"
+      },
+      {
+        "name": "Правдивая ложь",
+        "year": 1994,
+        "imdb": "tt0111503",
+        "original": "True Lies"
+      },
+      {
+        "name": "Скала",
+        "year": 1996,
+        "imdb": "tt0117500",
+        "original": "The Rock"
+      },
+      {
+        "name": "Воздушная тюрьма",
+        "year": 1997,
+        "imdb": "tt0118880",
+        "original": "Con Air"
+      },
+      {
+        "name": "Без лица",
+        "year": 1997,
+        "imdb": "tt0119094",
+        "original": "Face/Off"
+      },
+      {
+        "name": "Матрица",
+        "year": 1999,
+        "imdb": "tt0133093",
+        "original": "The Matrix"
+      },
+      {
+        "name": "Перевозчик",
+        "year": 2002,
+        "imdb": "tt0293662",
+        "original": "The Transporter"
+      },
+      {
+        "name": "Заложница",
+        "year": 2008,
+        "imdb": "tt0936501",
+        "original": "Taken"
+      },
+      {
+        "name": "Джон Уик",
+        "year": 2014,
+        "imdb": "tt2911666",
+        "original": "John Wick"
+      },
+      {
+        "name": "Безумный Макс: Дорога ярости",
+        "year": 2015,
+        "imdb": "tt1392190",
+        "original": "Mad Max: Fury Road"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_23",
+    "title": "Обладатели Оскара",
+    "start": "03-05",
+    "end": "03-15",
+    "entries": [
+      {
+        "name": "Крёстный отец",
+        "year": 1972,
+        "imdb": "tt0068646",
+        "original": "The Godfather"
+      },
+      {
+        "name": "Пролетая над гнездом кукушки",
+        "year": 1975,
+        "imdb": "tt0073486",
+        "original": "One Flew Over the Cuckoo's Nest"
+      },
+      {
+        "name": "Рокки",
+        "year": 1976,
+        "imdb": "tt0075148",
+        "original": "Rocky"
+      },
+      {
+        "name": "Человек дождя",
+        "year": 1988,
+        "imdb": "tt0095953",
+        "original": "Rain Man"
+      },
+      {
+        "name": "Список Шиндлера",
+        "year": 1993,
+        "imdb": "tt0108052",
+        "original": "Schindler's List"
+      },
+      {
+        "name": "Форрест Гамп",
+        "year": 1994,
+        "imdb": "tt0109830",
+        "original": "Forrest Gump"
+      },
+      {
+        "name": "Гладиатор",
+        "year": 2000,
+        "imdb": "tt0172495",
+        "original": "Gladiator"
+      },
+      {
+        "name": "Игры разума",
+        "year": 2001,
+        "imdb": "tt0268978",
+        "original": "A Beautiful Mind"
+      },
+      {
+        "name": "Отступники",
+        "year": 2006,
+        "imdb": "tt0407887",
+        "original": "The Departed"
+      },
+      {
+        "name": "Старикам тут не место",
+        "year": 2007,
+        "imdb": "tt0477348",
+        "original": "No Country for Old Men"
+      },
+      {
+        "name": "Миллионер из трущоб",
+        "year": 2008,
+        "imdb": "tt1010048",
+        "original": "Slumdog Millionaire"
+      },
+      {
+        "name": "Повелитель бури",
+        "year": 2008,
+        "imdb": "tt0887912",
+        "original": "The Hurt Locker"
+      },
+      {
+        "name": "Король говорит!",
+        "year": 2010,
+        "imdb": "tt1504320",
+        "original": "The King's Speech"
+      },
+      {
+        "name": "Операция «Арго»",
+        "year": 2012,
+        "imdb": "tt1024648",
+        "original": "Argo"
+      },
+      {
+        "name": "12 лет рабства",
+        "year": 2013,
+        "imdb": "tt2024544",
+        "original": "12 Years a Slave"
+      },
+      {
+        "name": "В центре внимания",
+        "year": 2015,
+        "imdb": "tt1895587",
+        "original": "Spotlight"
+      },
+      {
+        "name": "Зелёная книга",
+        "year": 2018,
+        "imdb": "tt6966692",
+        "original": "Green Book"
+      },
+      {
+        "name": "Паразиты",
+        "year": 2019,
+        "imdb": "tt6751668",
+        "original": "Parasite"
+      },
+      {
+        "name": "Оппенгеймер",
+        "year": 2023,
+        "imdb": "tt15398776",
+        "original": "Oppenheimer"
+      },
+      {
+        "name": "Анора",
+        "year": 2024,
+        "imdb": "tt28607951",
+        "original": "Anora"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_24",
+    "title": "Шпионские игры",
+    "start": "07-01",
+    "end": "07-10",
+    "entries": [
+      {
+        "name": "Миссия невыполнима",
+        "year": 1996,
+        "imdb": "tt0117060",
+        "original": "Mission: Impossible"
+      },
+      {
+        "name": "Миссия невыполнима: Протокол Фантом",
+        "year": 2011,
+        "imdb": "tt1229238",
+        "original": "Mission: Impossible – Ghost Protocol"
+      },
+      {
+        "name": "Миссия невыполнима: Последствия",
+        "year": 2018,
+        "imdb": "tt4912910",
+        "original": "Mission: Impossible – Fallout"
+      },
+      {
+        "name": "Идентификация Борна",
+        "year": 2002,
+        "imdb": "tt0258463",
+        "original": "The Bourne Identity"
+      },
+      {
+        "name": "Превосходство Борна",
+        "year": 2004,
+        "imdb": "tt0372183",
+        "original": "The Bourne Supremacy"
+      },
+      {
+        "name": "Ультиматум Борна",
+        "year": 2007,
+        "imdb": "tt0440963",
+        "original": "The Bourne Ultimatum"
+      },
+      {
+        "name": "Доктор Ноу",
+        "year": 1962,
+        "imdb": "tt0055928",
+        "original": "Dr. No"
+      },
+      {
+        "name": "Голдфингер",
+        "year": 1964,
+        "imdb": "tt0058150",
+        "original": "Goldfinger"
+      },
+      {
+        "name": "Золотой глаз",
+        "year": 1995,
+        "imdb": "tt0113189",
+        "original": "GoldenEye"
+      },
+      {
+        "name": "Казино Рояль",
+        "year": 2006,
+        "imdb": "tt0381061",
+        "original": "Casino Royale"
+      },
+      {
+        "name": "Квант милосердия",
+        "year": 2008,
+        "imdb": "tt0830515",
+        "original": "Quantum of Solace"
+      },
+      {
+        "name": "007: Координаты «Скайфолл»",
+        "year": 2012,
+        "imdb": "tt1074638",
+        "original": "Skyfall"
+      },
+      {
+        "name": "007: Спектр",
+        "year": 2015,
+        "imdb": "tt2379713",
+        "original": "Spectre"
+      },
+      {
+        "name": "Не время умирать",
+        "year": 2021,
+        "imdb": "tt2382320",
+        "original": "No Time to Die"
+      },
+      {
+        "name": "Агенты А.Н.К.Л.",
+        "year": 2015,
+        "imdb": "tt1638355",
+        "original": "The Man from U.N.C.L.E."
+      },
+      {
+        "name": "Kingsman: Секретная служба",
+        "year": 2014,
+        "imdb": "tt2802144",
+        "original": "Kingsman: The Secret Service"
+      },
+      {
+        "name": "Шпионский мост",
+        "year": 2015,
+        "imdb": "tt3682448",
+        "original": "Bridge of Spies"
+      },
+      {
+        "name": "Шпион, выйди вон!",
+        "year": 2011,
+        "imdb": "tt1340800",
+        "original": "Tinker Tailor Soldier Spy"
+      },
+      {
+        "name": "Шпионские игры",
+        "year": 2001,
+        "imdb": "tt0266987",
+        "original": "Spy Game"
+      },
+      {
+        "name": "Солт",
+        "year": 2010,
+        "imdb": "tt0944835",
+        "original": "Salt"
+      },
+      {
+        "name": "Взрывная блондинка",
+        "year": 2017,
+        "imdb": "tt2406566",
+        "original": "Atomic Blonde"
+      },
+      {
+        "name": "Красный воробей",
+        "year": 2018,
+        "imdb": "tt2873282",
+        "original": "Red Sparrow"
+      },
+      {
+        "name": "Шпион",
+        "year": 2015,
+        "imdb": "tt3079380",
+        "original": "Spy"
+      },
+      {
+        "name": "Джонни Инглиш",
+        "year": 2003,
+        "imdb": "tt0274166",
+        "original": "Johnny English"
+      },
+      {
+        "name": "Агент Джонни Инглиш: Перезагрузка",
+        "year": 2011,
+        "imdb": "tt1634122",
+        "original": "Johnny English Reborn"
+      },
+      {
+        "name": "Остин Пауэрс: Человек-загадка международного масштаба",
+        "year": 1997,
+        "imdb": "tt0118655",
+        "original": "Austin Powers: International Man of Mystery"
+      },
+      {
+        "name": "РЭД",
+        "year": 2010,
+        "imdb": "tt1245526",
+        "original": "RED"
+      },
+      {
+        "name": "Код доступа «Кейптаун»",
+        "year": 2012,
+        "imdb": "tt1599348",
+        "original": "Safe House"
+      },
+      {
+        "name": "Совокупность лжи",
+        "year": 2008,
+        "imdb": "tt0758774",
+        "original": "Body of Lies"
+      },
+      {
+        "name": "Рыцарь дня",
+        "year": 2010,
+        "imdb": "tt1013743",
+        "original": "Knight and Day"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_25",
+    "title": "На полной скорости",
+    "start": "08-01",
+    "end": "08-10",
+    "entries": [
+      {
+        "name": "Форсаж",
+        "year": 2001,
+        "imdb": "tt0232500",
+        "original": "The Fast and the Furious"
+      },
+      {
+        "name": "Двойной форсаж",
+        "year": 2003,
+        "imdb": "tt0322259",
+        "original": "2 Fast 2 Furious"
+      },
+      {
+        "name": "Тройной форсаж: Токийский дрифт",
+        "year": 2006,
+        "imdb": "tt0463985",
+        "original": "The Fast and the Furious: Tokyo Drift"
+      },
+      {
+        "name": "Форсаж 5",
+        "year": 2011,
+        "imdb": "tt1596343",
+        "original": "Fast Five"
+      },
+      {
+        "name": "Угнать за 60 секунд",
+        "year": 2000,
+        "imdb": "tt0187078",
+        "original": "Gone in 60 Seconds"
+      },
+      {
+        "name": "Малыш на драйве",
+        "year": 2017,
+        "imdb": "tt3890160",
+        "original": "Baby Driver"
+      },
+      {
+        "name": "Драйв",
+        "year": 2011,
+        "imdb": "tt0780504",
+        "original": "Drive"
+      },
+      {
+        "name": "Гонка",
+        "year": 2013,
+        "imdb": "tt1979320",
+        "original": "Rush"
+      },
+      {
+        "name": "Ford против Ferrari",
+        "year": 2019,
+        "imdb": "tt1950186",
+        "original": "Ford v Ferrari"
+      },
+      {
+        "name": "F1",
+        "year": 2025,
+        "imdb": "tt16311594",
+        "original": "F1"
+      },
+      {
+        "name": "Гран Туризмо",
+        "year": 2023,
+        "imdb": "tt4495098",
+        "original": "Gran Turismo"
+      },
+      {
+        "name": "Феррари",
+        "year": 2023,
+        "imdb": "tt3758542",
+        "original": "Ferrari"
+      },
+      {
+        "name": "Need for Speed: Жажда скорости",
+        "year": 2014,
+        "imdb": "tt2369135",
+        "original": "Need for Speed"
+      },
+      {
+        "name": "Такси",
+        "year": 1998,
+        "imdb": "tt0152930",
+        "original": "Taxi"
+      },
+      {
+        "name": "Такси 2",
+        "year": 2000,
+        "imdb": "tt0183869",
+        "original": "Taxi 2"
+      },
+      {
+        "name": "Перевозчик",
+        "year": 2002,
+        "imdb": "tt0293662",
+        "original": "The Transporter"
+      },
+      {
+        "name": "Перевозчик 2",
+        "year": 2005,
+        "imdb": "tt0388482",
+        "original": "Transporter 2"
+      },
+      {
+        "name": "Безумный Макс: Дорога ярости",
+        "year": 2015,
+        "imdb": "tt1392190",
+        "original": "Mad Max: Fury Road"
+      },
+      {
+        "name": "Смертельная гонка",
+        "year": 2008,
+        "imdb": "tt0452608",
+        "original": "Death Race"
+      },
+      {
+        "name": "Гонщик",
+        "year": 2001,
+        "imdb": "tt0132245",
+        "original": "Driven"
+      },
+      {
+        "name": "Спиди-гонщик",
+        "year": 2008,
+        "imdb": "tt0811080",
+        "original": "Speed Racer"
+      },
+      {
+        "name": "Тачки",
+        "year": 2006,
+        "imdb": "tt0317219",
+        "original": "Cars"
+      },
+      {
+        "name": "Тачки 2",
+        "year": 2011,
+        "imdb": "tt1216475",
+        "original": "Cars 2"
+      },
+      {
+        "name": "Тачки 3",
+        "year": 2017,
+        "imdb": "tt3606752",
+        "original": "Cars 3"
+      },
+      {
+        "name": "Гонки «Пушечное ядро»",
+        "year": 1981,
+        "imdb": "tt0082136",
+        "original": "The Cannonball Run"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_26",
+    "title": "Большие ограбления",
+    "start": "10-01",
+    "end": "10-15",
+    "entries": [
+      {
+        "name": "11 друзей Оушена",
+        "year": 2001,
+        "imdb": "tt0240772",
+        "original": "Ocean's Eleven"
+      },
+      {
+        "name": "12 друзей Оушена",
+        "year": 2004,
+        "imdb": "tt0349903",
+        "original": "Ocean's Twelve"
+      },
+      {
+        "name": "13 друзей Оушена",
+        "year": 2007,
+        "imdb": "tt0496806",
+        "original": "Ocean's Thirteen"
+      },
+      {
+        "name": "Иллюзия обмана",
+        "year": 2013,
+        "imdb": "tt1670345",
+        "original": "Now You See Me"
+      },
+      {
+        "name": "Иллюзия обмана 2",
+        "year": 2016,
+        "imdb": "tt3110958",
+        "original": "Now You See Me 2"
+      },
+      {
+        "name": "Ограбление по-итальянски",
+        "year": 2003,
+        "imdb": "tt0317740",
+        "original": "The Italian Job"
+      },
+      {
+        "name": "Не пойман - не вор",
+        "year": 2006,
+        "imdb": "tt0454848",
+        "original": "Inside Man"
+      },
+      {
+        "name": "Схватка",
+        "year": 1995,
+        "imdb": "tt0113277",
+        "original": "Heat"
+      },
+      {
+        "name": "Город воров",
+        "year": 2010,
+        "imdb": "tt0840361",
+        "original": "The Town"
+      },
+      {
+        "name": "Охота на воров",
+        "year": 2018,
+        "imdb": "tt1259528",
+        "original": "Den of Thieves"
+      },
+      {
+        "name": "Малыш на драйве",
+        "year": 2017,
+        "imdb": "tt3890160",
+        "original": "Baby Driver"
+      },
+      {
+        "name": "Угнать за 60 секунд",
+        "year": 2000,
+        "imdb": "tt0187078",
+        "original": "Gone in 60 Seconds"
+      },
+      {
+        "name": "Форсаж 5",
+        "year": 2011,
+        "imdb": "tt1596343",
+        "original": "Fast Five"
+      },
+      {
+        "name": "Карты, деньги, два ствола",
+        "year": 1998,
+        "imdb": "tt0120735",
+        "original": "Lock, Stock and Two Smoking Barrels"
+      },
+      {
+        "name": "Большой куш",
+        "year": 2000,
+        "imdb": "tt0208092",
+        "original": "Snatch"
+      },
+      {
+        "name": "Джентльмены",
+        "year": 2019,
+        "imdb": "tt8367814",
+        "original": "The Gentlemen"
+      },
+      {
+        "name": "Афера",
+        "year": 1973,
+        "imdb": "tt0070735",
+        "original": "The Sting"
+      },
+      {
+        "name": "Афера Томаса Крауна",
+        "year": 1999,
+        "imdb": "tt0155267",
+        "original": "The Thomas Crown Affair"
+      },
+      {
+        "name": "Поймай меня, если сможешь",
+        "year": 2002,
+        "imdb": "tt0264464",
+        "original": "Catch Me If You Can"
+      },
+      {
+        "name": "Фокус",
+        "year": 2015,
+        "imdb": "tt2381941",
+        "original": "Focus"
+      },
+      {
+        "name": "Великолепная афера",
+        "year": 2003,
+        "imdb": "tt0325805",
+        "original": "Matchstick Men"
+      },
+      {
+        "name": "Афера по-американски",
+        "year": 2013,
+        "imdb": "tt1800241",
+        "original": "American Hustle"
+      },
+      {
+        "name": "Удача Логана",
+        "year": 2017,
+        "imdb": "tt5439796",
+        "original": "Logan Lucky"
+      },
+      {
+        "name": "Ограбление на Бейкер-стрит",
+        "year": 2008,
+        "imdb": "tt0200465",
+        "original": "The Bank Job"
+      },
+      {
+        "name": "Ограбление по-французски",
+        "year": 2003,
+        "imdb": "tt0311329",
+        "original": "Crime Spree"
+      },
+      {
+        "name": "Ва-банк",
+        "year": 1981,
+        "imdb": "tt0083271",
+        "original": "Vabank"
+      },
+      {
+        "name": "Бешеные псы",
+        "year": 1992,
+        "imdb": "tt0105236",
+        "original": "Reservoir Dogs"
+      },
+      {
+        "name": "Как украсть миллион",
+        "year": 1966,
+        "imdb": "tt0060522",
+        "original": "How to Steal a Million"
+      },
+      {
+        "name": "Ограбление казино",
+        "year": 2012,
+        "imdb": "tt1764234",
+        "original": "Killing Them Softly"
+      },
+      {
+        "name": "Гнев человеческий",
+        "year": 2021,
+        "imdb": "tt11083552",
+        "original": "Wrath of Man"
+      },
+      {
+        "name": "Двадцать одно",
+        "year": 2008,
+        "imdb": "tt0478087",
+        "original": "21"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_27",
+    "title": "Вселенная DC",
+    "start": "11-01",
+    "end": "11-15",
+    "entries": [
+      {
+        "name": "Бэтмен",
+        "year": 1989,
+        "imdb": "tt0096895",
+        "original": "Batman"
+      },
+      {
+        "name": "Бэтмен возвращается",
+        "year": 1992,
+        "imdb": "tt0103776",
+        "original": "Batman Returns"
+      },
+      {
+        "name": "Бэтмен: Начало",
+        "year": 2005,
+        "imdb": "tt0372784",
+        "original": "Batman Begins"
+      },
+      {
+        "name": "Темный рыцарь",
+        "year": 2008,
+        "imdb": "tt0468569",
+        "original": "The Dark Knight"
+      },
+      {
+        "name": "Темный рыцарь: Возрождение легенды",
+        "year": 2012,
+        "imdb": "tt1345836",
+        "original": "The Dark Knight Rises"
+      },
+      {
+        "name": "Бэтмен",
+        "year": 2022,
+        "imdb": "tt1877830",
+        "original": "The Batman"
+      },
+      {
+        "name": "Супермен",
+        "year": 1978,
+        "imdb": "tt0078346",
+        "original": "Superman"
+      },
+      {
+        "name": "Человек из стали",
+        "year": 2013,
+        "imdb": "tt0770828",
+        "original": "Man of Steel"
+      },
+      {
+        "name": "Бэтмен против Супермена: На заре справедливости",
+        "year": 2016,
+        "imdb": "tt2975590",
+        "original": "Batman v Superman: Dawn of Justice"
+      },
+      {
+        "name": "Супермен",
+        "year": 2025,
+        "imdb": "tt5950044",
+        "original": "Superman"
+      },
+      {
+        "name": "Чудо-женщина",
+        "year": 2017,
+        "imdb": "tt0451279",
+        "original": "Wonder Woman"
+      },
+      {
+        "name": "Лига справедливости Зака Снайдера",
+        "year": 2021,
+        "imdb": "tt12361974",
+        "original": "Zack Snyder's Justice League"
+      },
+      {
+        "name": "Аквамен",
+        "year": 2018,
+        "imdb": "tt1477834",
+        "original": "Aquaman"
+      },
+      {
+        "name": "Шазам!",
+        "year": 2019,
+        "imdb": "tt0448115",
+        "original": "Shazam!"
+      },
+      {
+        "name": "Отряд самоубийц: Миссия навылет",
+        "year": 2021,
+        "imdb": "tt6334354",
+        "original": "The Suicide Squad"
+      },
+      {
+        "name": "Флэш",
+        "year": 2023,
+        "imdb": "tt0439572",
+        "original": "The Flash"
+      },
+      {
+        "name": "Джокер",
+        "year": 2019,
+        "imdb": "tt7286456",
+        "original": "Joker"
+      },
+      {
+        "name": "Хранители",
+        "year": 2009,
+        "imdb": "tt0409459",
+        "original": "Watchmen"
+      },
+      {
+        "name": "Константин: Повелитель тьмы",
+        "year": 2005,
+        "imdb": "tt0360486",
+        "original": "Constantine"
+      },
+      {
+        "name": "V значит вендетта",
+        "year": 2005,
+        "imdb": "tt0434409",
+        "original": "V for Vendetta"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_28",
+    "title": "Путешествия во времени",
+    "start": "01-26",
+    "end": "01-31",
+    "entries": [
+      {
+        "name": "Назад в будущее",
+        "year": 1985,
+        "imdb": "tt0088763",
+        "original": "Back to the Future"
+      },
+      {
+        "name": "Назад в будущее 2",
+        "year": 1989,
+        "imdb": "tt0096874",
+        "original": "Back to the Future Part II"
+      },
+      {
+        "name": "Назад в будущее 3",
+        "year": 1990,
+        "imdb": "tt0099088",
+        "original": "Back to the Future Part III"
+      },
+      {
+        "name": "Терминатор",
+        "year": 1984,
+        "imdb": "tt0088247",
+        "original": "The Terminator"
+      },
+      {
+        "name": "Терминатор 2: Судный день",
+        "year": 1991,
+        "imdb": "tt0103064",
+        "original": "Terminator 2: Judgment Day"
+      },
+      {
+        "name": "Эффект бабочки",
+        "year": 2004,
+        "imdb": "tt0289879",
+        "original": "The Butterfly Effect"
+      },
+      {
+        "name": "День сурка",
+        "year": 1993,
+        "imdb": "tt0107048",
+        "original": "Groundhog Day"
+      },
+      {
+        "name": "Грань будущего",
+        "year": 2014,
+        "imdb": "tt1631867",
+        "original": "Edge of Tomorrow"
+      },
+      {
+        "name": "Петля времени",
+        "year": 2012,
+        "imdb": "tt1276104",
+        "original": "Looper"
+      },
+      {
+        "name": "Исходный код",
+        "year": 2011,
+        "imdb": "tt0945513",
+        "original": "Source Code"
+      },
+      {
+        "name": "Дежавю",
+        "year": 2006,
+        "imdb": "tt0453467",
+        "original": "Deja Vu"
+      },
+      {
+        "name": "Полночь в Париже",
+        "year": 2011,
+        "imdb": "tt1605783",
+        "original": "Midnight in Paris"
+      },
+      {
+        "name": "Кейт и Лео",
+        "year": 2001,
+        "imdb": "tt0035423",
+        "original": "Kate & Leopold"
+      },
+      {
+        "name": "Довод",
+        "year": 2020,
+        "imdb": "tt6723592",
+        "original": "Tenet"
+      },
+      {
+        "name": "Счастливого дня смерти",
+        "year": 2017,
+        "imdb": "tt5308322",
+        "original": "Happy Death Day"
+      },
+      {
+        "name": "Проект «Адам»",
+        "year": 2022,
+        "imdb": "tt2463208",
+        "original": "The Adam Project"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_29",
+    "title": "Игры разума",
+    "start": "03-21",
+    "end": "03-31",
+    "entries": [
+      {
+        "name": "Начало",
+        "year": 2010,
+        "imdb": "tt1375666",
+        "original": "Inception"
+      },
+      {
+        "name": "Престиж",
+        "year": 2006,
+        "imdb": "tt0482571",
+        "original": "The Prestige"
+      },
+      {
+        "name": "Помни",
+        "year": 2000,
+        "imdb": "tt0209144",
+        "original": "Memento"
+      },
+      {
+        "name": "Игра",
+        "year": 1997,
+        "imdb": "tt0119174",
+        "original": "The Game"
+      },
+      {
+        "name": "Остров проклятых",
+        "year": 2010,
+        "imdb": "tt1130884",
+        "original": "Shutter Island"
+      },
+      {
+        "name": "Бойцовский клуб",
+        "year": 1999,
+        "imdb": "tt0137523",
+        "original": "Fight Club"
+      },
+      {
+        "name": "Матрица",
+        "year": 1999,
+        "imdb": "tt0133093",
+        "original": "The Matrix"
+      },
+      {
+        "name": "Шоу Трумана",
+        "year": 1998,
+        "imdb": "tt0120382",
+        "original": "The Truman Show"
+      },
+      {
+        "name": "Ванильное небо",
+        "year": 2001,
+        "imdb": "tt0259711",
+        "original": "Vanilla Sky"
+      },
+      {
+        "name": "Машинист",
+        "year": 2004,
+        "imdb": "tt0361862",
+        "original": "The Machinist"
+      },
+      {
+        "name": "Иллюзионист",
+        "year": 2006,
+        "imdb": "tt0443543",
+        "original": "The Illusionist"
+      },
+      {
+        "name": "Шестое чувство",
+        "year": 1999,
+        "imdb": "tt0167404",
+        "original": "The Sixth Sense"
+      },
+      {
+        "name": "Господин Никто",
+        "year": 2009,
+        "imdb": "tt0485947",
+        "original": "Mr. Nobody"
+      },
+      {
+        "name": "Малхолланд Драйв",
+        "year": 2001,
+        "imdb": "tt0166924",
+        "original": "Mulholland Dr."
+      },
+      {
+        "name": "Транс",
+        "year": 2013,
+        "imdb": "tt1924429",
+        "original": "Trance"
+      },
+      {
+        "name": "Игры разума",
+        "year": 2001,
+        "imdb": "tt0268978",
+        "original": "A Beautiful Mind"
+      },
+      {
+        "name": "Планета Ка-Пэкс",
+        "year": 2001,
+        "imdb": "tt0272152",
+        "original": "K-PAX"
+      },
+      {
+        "name": "Треугольник",
+        "year": 2009,
+        "imdb": "tt1187064",
+        "original": "Triangle"
+      },
+      {
+        "name": "Обливион",
+        "year": 2013,
+        "imdb": "tt1483013",
+        "original": "Oblivion"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_30",
+    "title": "Смех до слез",
+    "start": "04-10",
+    "end": "04-20",
+    "entries": [
+      {
+        "name": "Маска",
+        "year": 1994,
+        "imdb": "tt0110475",
+        "original": "The Mask"
+      },
+      {
+        "name": "Брюс Всемогущий",
+        "year": 2003,
+        "imdb": "tt0315327",
+        "original": "Bruce Almighty"
+      },
+      {
+        "name": "Лжец, лжец",
+        "year": 1997,
+        "imdb": "tt0119528",
+        "original": "Liar Liar"
+      },
+      {
+        "name": "Эйс Вентура: Розыск домашних животных",
+        "year": 1994,
+        "imdb": "tt0109040",
+        "original": "Ace Ventura: Pet Detective"
+      },
+      {
+        "name": "Тупой и еще тупее",
+        "year": 1994,
+        "imdb": "tt0109686",
+        "original": "Dumb and Dumber"
+      },
+      {
+        "name": "Мальчишник в Вегасе",
+        "year": 2009,
+        "imdb": "tt1119646",
+        "original": "The Hangover"
+      },
+      {
+        "name": "Мальчишник 2: Из Вегаса в Бангкок",
+        "year": 2011,
+        "imdb": "tt1411697",
+        "original": "The Hangover Part II"
+      },
+      {
+        "name": "Мы - Миллеры",
+        "year": 2013,
+        "imdb": "tt1723121",
+        "original": "We're the Millers"
+      },
+      {
+        "name": "Несносные боссы",
+        "year": 2011,
+        "imdb": "tt1499658",
+        "original": "Horrible Bosses"
+      },
+      {
+        "name": "Евротур",
+        "year": 2004,
+        "imdb": "tt0356150",
+        "original": "EuroTrip"
+      },
+      {
+        "name": "Американский пирог",
+        "year": 1999,
+        "imdb": "tt0163651",
+        "original": "American Pie"
+      },
+      {
+        "name": "Очень страшное кино",
+        "year": 2000,
+        "imdb": "tt0175142",
+        "original": "Scary Movie"
+      },
+      {
+        "name": "Знакомство с родителями",
+        "year": 2000,
+        "imdb": "tt0212338",
+        "original": "Meet the Parents"
+      },
+      {
+        "name": "Знакомство с Факерами",
+        "year": 2004,
+        "imdb": "tt0290002",
+        "original": "Meet the Fockers"
+      },
+      {
+        "name": "Крысиные бега",
+        "year": 2001,
+        "imdb": "tt0250687",
+        "original": "Rat Race"
+      },
+      {
+        "name": "Мистер Бин",
+        "year": 1997,
+        "imdb": "tt0118689",
+        "original": "Bean"
+      },
+      {
+        "name": "Каникулы мистера Бина",
+        "year": 2007,
+        "imdb": "tt0453451",
+        "original": "Mr. Bean's Holiday"
+      },
+      {
+        "name": "Агент Джонни Инглиш",
+        "year": 2003,
+        "imdb": "tt0274166",
+        "original": "Johnny English"
+      },
+      {
+        "name": "Голый пистолет",
+        "year": 1988,
+        "imdb": "tt0095705",
+        "original": "The Naked Gun: From the Files of Police Squad!"
+      },
+      {
+        "name": "Аэроплан!",
+        "year": 1980,
+        "imdb": "tt0080339",
+        "original": "Airplane!"
+      },
+      {
+        "name": "Горячие головы",
+        "year": 1991,
+        "imdb": "tt0102059",
+        "original": "Hot Shots!"
+      },
+      {
+        "name": "Полицейская академия",
+        "year": 1984,
+        "imdb": "tt0087928",
+        "original": "Police Academy"
+      },
+      {
+        "name": "Большой Лебовски",
+        "year": 1998,
+        "imdb": "tt0118715",
+        "original": "The Big Lebowski"
+      },
+      {
+        "name": "Борат",
+        "year": 2006,
+        "imdb": "tt0443453",
+        "original": "Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan"
+      },
+      {
+        "name": "Диктатор",
+        "year": 2012,
+        "imdb": "tt1645170",
+        "original": "The Dictator"
+      },
+      {
+        "name": "Не шутите с Зоханом",
+        "year": 2008,
+        "imdb": "tt0960144",
+        "original": "You Don't Mess with the Zohan"
+      },
+      {
+        "name": "Впритык",
+        "year": 2010,
+        "imdb": "tt1231583",
+        "original": "Due Date"
+      },
+      {
+        "name": "Час пик",
+        "year": 1998,
+        "imdb": "tt0120812",
+        "original": "Rush Hour"
+      },
+      {
+        "name": "1+1",
+        "year": 2011,
+        "imdb": "tt1675434",
+        "original": "Intouchables"
+      },
+      {
+        "name": "О чем говорят мужчины",
+        "year": 2010,
+        "imdb": "tt1595366",
+        "original": "O chyom govoryat muzhchiny"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_31",
+    "title": "Исторические эпопеи",
+    "start": "05-11",
+    "end": "05-20",
+    "entries": [
+      {
+        "name": "Гладиатор",
+        "year": 2000,
+        "imdb": "tt0172495",
+        "original": "Gladiator"
+      },
+      {
+        "name": "Гладиатор 2",
+        "year": 2024,
+        "imdb": "tt9218128",
+        "original": "Gladiator II"
+      },
+      {
+        "name": "Троя",
+        "year": 2004,
+        "imdb": "tt0332452",
+        "original": "Troy"
+      },
+      {
+        "name": "Храброе сердце",
+        "year": 1995,
+        "imdb": "tt0112573",
+        "original": "Braveheart"
+      },
+      {
+        "name": "Царство небесное",
+        "year": 2005,
+        "imdb": "tt0320661",
+        "original": "Kingdom of Heaven"
+      },
+      {
+        "name": "Александр",
+        "year": 2004,
+        "imdb": "tt0346491",
+        "original": "Alexander"
+      },
+      {
+        "name": "300 спартанцев",
+        "year": 2006,
+        "imdb": "tt0416449",
+        "original": "300"
+      },
+      {
+        "name": "Бен-Гур",
+        "year": 1959,
+        "imdb": "tt0052618",
+        "original": "Ben-Hur"
+      },
+      {
+        "name": "Король Артур",
+        "year": 2004,
+        "imdb": "tt0349683",
+        "original": "King Arthur"
+      },
+      {
+        "name": "Меч короля Артура",
+        "year": 2017,
+        "imdb": "tt1972591",
+        "original": "King Arthur: Legend of the Sword"
+      },
+      {
+        "name": "Робин Гуд",
+        "year": 2010,
+        "imdb": "tt0955308",
+        "original": "Robin Hood"
+      },
+      {
+        "name": "Робин Гуд: Принц воров",
+        "year": 1991,
+        "imdb": "tt0102798",
+        "original": "Robin Hood: Prince of Thieves"
+      },
+      {
+        "name": "Король",
+        "year": 2019,
+        "imdb": "tt7984766",
+        "original": "The King"
+      },
+      {
+        "name": "Наполеон",
+        "year": 2023,
+        "imdb": "tt13287846",
+        "original": "Napoleon"
+      },
+      {
+        "name": "Хозяин морей: На краю Земли",
+        "year": 2003,
+        "imdb": "tt0311113",
+        "original": "Master and Commander: The Far Side of the World"
+      },
+      {
+        "name": "Последний из могикан",
+        "year": 1992,
+        "imdb": "tt0104691",
+        "original": "The Last of the Mohicans"
+      },
+      {
+        "name": "Выживший",
+        "year": 2015,
+        "imdb": "tt1663202",
+        "original": "The Revenant"
+      },
+      {
+        "name": "Граф Монте-Кристо",
+        "year": 2024,
+        "imdb": "tt26446278",
+        "original": "Le Comte de Monte-Cristo"
+      },
+      {
+        "name": "Три мушкетера: Д’Артаньян",
+        "year": 2023,
+        "imdb": "tt12672536",
+        "original": "Les trois mousquetaires: D'Artagnan"
+      },
+      {
+        "name": "Три мушкетера: Миледи",
+        "year": 2023,
+        "imdb": "tt12672620",
+        "original": "Les trois mousquetaires: Milady"
+      },
+      {
+        "name": "Железная маска",
+        "year": 1998,
+        "imdb": "tt0120744",
+        "original": "The Man in the Iron Mask"
+      },
+      {
+        "name": "Маска Зорро",
+        "year": 1998,
+        "imdb": "tt0120746",
+        "original": "The Mask of Zorro"
+      },
+      {
+        "name": "Орел Девятого легиона",
+        "year": 2011,
+        "imdb": "tt1034389",
+        "original": "The Eagle"
+      },
+      {
+        "name": "Ватерлоо",
+        "year": 1970,
+        "imdb": "tt0066549",
+        "original": "Waterloo"
+      },
+      {
+        "name": "Война и мир",
+        "year": 1965,
+        "imdb": "tt0063794",
+        "original": "Voyna i mir"
+      },
+      {
+        "name": "Сибирский цирюльник",
+        "year": 1998,
+        "imdb": "tt0120125",
+        "original": "Sibirskiy tsiryulnik"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_32",
+    "title": "Мир анимации",
+    "start": "06-10",
+    "end": "06-20",
+    "entries": [
+      {
+        "name": "Король Лев",
+        "year": 1994,
+        "imdb": "tt0110357",
+        "original": "The Lion King"
+      },
+      {
+        "name": "Аладдин",
+        "year": 1992,
+        "imdb": "tt0103639",
+        "original": "Aladdin"
+      },
+      {
+        "name": "Красавица и Чудовище",
+        "year": 1991,
+        "imdb": "tt0101414",
+        "original": "Beauty and the Beast"
+      },
+      {
+        "name": "Геркулес",
+        "year": 1997,
+        "imdb": "tt0119282",
+        "original": "Hercules"
+      },
+      {
+        "name": "Тарзан",
+        "year": 1999,
+        "imdb": "tt0120855",
+        "original": "Tarzan"
+      },
+      {
+        "name": "Лило и Стич",
+        "year": 2002,
+        "imdb": "tt0275847",
+        "original": "Lilo & Stitch"
+      },
+      {
+        "name": "Холодное сердце",
+        "year": 2013,
+        "imdb": "tt2294629",
+        "original": "Frozen"
+      },
+      {
+        "name": "Зверополис",
+        "year": 2016,
+        "imdb": "tt2948356",
+        "original": "Zootopia"
+      },
+      {
+        "name": "Зверополис 2",
+        "year": 2025,
+        "imdb": "tt26443597",
+        "original": "Zootopia 2"
+      },
+      {
+        "name": "Ральф",
+        "year": 2012,
+        "imdb": "tt1772341",
+        "original": "Wreck-It Ralph"
+      },
+      {
+        "name": "История игрушек",
+        "year": 1995,
+        "imdb": "tt0114709",
+        "original": "Toy Story"
+      },
+      {
+        "name": "Корпорация монстров",
+        "year": 2001,
+        "imdb": "tt0198781",
+        "original": "Monsters, Inc."
+      },
+      {
+        "name": "В поисках Немо",
+        "year": 2003,
+        "imdb": "tt0266543",
+        "original": "Finding Nemo"
+      },
+      {
+        "name": "Суперсемейка",
+        "year": 2004,
+        "imdb": "tt0317705",
+        "original": "The Incredibles"
+      },
+      {
+        "name": "Тачки",
+        "year": 2006,
+        "imdb": "tt0317219",
+        "original": "Cars"
+      },
+      {
+        "name": "Рататуй",
+        "year": 2007,
+        "imdb": "tt0382932",
+        "original": "Ratatouille"
+      },
+      {
+        "name": "ВАЛЛ-И",
+        "year": 2008,
+        "imdb": "tt0910970",
+        "original": "WALL·E"
+      },
+      {
+        "name": "Вверх",
+        "year": 2009,
+        "imdb": "tt1049413",
+        "original": "Up"
+      },
+      {
+        "name": "Головоломка",
+        "year": 2015,
+        "imdb": "tt2096673",
+        "original": "Inside Out"
+      },
+      {
+        "name": "Головоломка 2",
+        "year": 2024,
+        "imdb": "tt22022452",
+        "original": "Inside Out 2"
+      },
+      {
+        "name": "Тайна Коко",
+        "year": 2017,
+        "imdb": "tt2380307",
+        "original": "Coco"
+      },
+      {
+        "name": "Душа",
+        "year": 2020,
+        "imdb": "tt2948372",
+        "original": "Soul"
+      },
+      {
+        "name": "Шрек",
+        "year": 2001,
+        "imdb": "tt0126029",
+        "original": "Shrek"
+      },
+      {
+        "name": "Шрек 2",
+        "year": 2004,
+        "imdb": "tt0298148",
+        "original": "Shrek 2"
+      },
+      {
+        "name": "Кот в сапогах: Последнее желание",
+        "year": 2022,
+        "imdb": "tt3915174",
+        "original": "Puss in Boots: The Last Wish"
+      },
+      {
+        "name": "Мадагаскар",
+        "year": 2005,
+        "imdb": "tt0351283",
+        "original": "Madagascar"
+      },
+      {
+        "name": "Кунг-фу Панда",
+        "year": 2008,
+        "imdb": "tt0441773",
+        "original": "Kung Fu Panda"
+      },
+      {
+        "name": "Как приручить дракона",
+        "year": 2010,
+        "imdb": "tt0892769",
+        "original": "How to Train Your Dragon"
+      },
+      {
+        "name": "Мегамозг",
+        "year": 2010,
+        "imdb": "tt1001526",
+        "original": "Megamind"
+      },
+      {
+        "name": "Семейка Крудс",
+        "year": 2013,
+        "imdb": "tt0481499",
+        "original": "The Croods"
+      },
+      {
+        "name": "Ледниковый период",
+        "year": 2002,
+        "imdb": "tt0268380",
+        "original": "Ice Age"
+      },
+      {
+        "name": "Ледниковый период 2: Глобальное потепление",
+        "year": 2006,
+        "imdb": "tt0438097",
+        "original": "Ice Age: The Meltdown"
+      },
+      {
+        "name": "Гадкий я",
+        "year": 2010,
+        "imdb": "tt1323594",
+        "original": "Despicable Me"
+      },
+      {
+        "name": "Миньоны",
+        "year": 2015,
+        "imdb": "tt2293640",
+        "original": "Minions"
+      },
+      {
+        "name": "Зверопой",
+        "year": 2016,
+        "imdb": "tt3470600",
+        "original": "Sing"
+      },
+      {
+        "name": "Тайная жизнь домашних животных",
+        "year": 2016,
+        "imdb": "tt2709768",
+        "original": "The Secret Life of Pets"
+      },
+      {
+        "name": "Человек-паук: Через вселенные",
+        "year": 2018,
+        "imdb": "tt4633694",
+        "original": "Spider-Man: Into the Spider-Verse"
+      },
+      {
+        "name": "Человек-паук: Паутина вселенных",
+        "year": 2023,
+        "imdb": "tt9362722",
+        "original": "Spider-Man: Across the Spider-Verse"
+      },
+      {
+        "name": "Братья Супер Марио в кино",
+        "year": 2023,
+        "imdb": "tt6718170",
+        "original": "The Super Mario Bros. Movie"
+      },
+      {
+        "name": "Унесенные призраками",
+        "year": 2001,
+        "imdb": "tt0245429",
+        "original": "Sen to Chihiro no kamikakushi"
+      },
+      {
+        "name": "Ходячий замок",
+        "year": 2004,
+        "imdb": "tt0347149",
+        "original": "Hauru no ugoku shiro"
+      },
+      {
+        "name": "Приключения Тинтина: Тайна Единорога",
+        "year": 2011,
+        "imdb": "tt0983193",
+        "original": "The Adventures of Tintin"
+      },
+      {
+        "name": "Фантастический мистер Фокс",
+        "year": 2009,
+        "imdb": "tt0432283",
+        "original": "Fantastic Mr. Fox"
+      },
+      {
+        "name": "ЛЕГО Фильм",
+        "year": 2014,
+        "imdb": "tt1490017",
+        "original": "The LEGO Movie"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_33",
+    "title": "Большие катастрофы",
+    "start": "07-11",
+    "end": "07-20",
+    "entries": [
+      {
+        "name": "Послезавтра",
+        "year": 2004,
+        "imdb": "tt0319262",
+        "original": "The Day After Tomorrow"
+      },
+      {
+        "name": "2012",
+        "year": 2009,
+        "imdb": "tt1190080",
+        "original": "2012"
+      },
+      {
+        "name": "Разлом Сан-Андреас",
+        "year": 2015,
+        "imdb": "tt2126355",
+        "original": "San Andreas"
+      },
+      {
+        "name": "Геошторм",
+        "year": 2017,
+        "imdb": "tt1981128",
+        "original": "Geostorm"
+      },
+      {
+        "name": "Армагеддон",
+        "year": 1998,
+        "imdb": "tt0120591",
+        "original": "Armageddon"
+      },
+      {
+        "name": "Столкновение с бездной",
+        "year": 1998,
+        "imdb": "tt0120647",
+        "original": "Deep Impact"
+      },
+      {
+        "name": "Гренландия",
+        "year": 2020,
+        "imdb": "tt7737786",
+        "original": "Greenland"
+      },
+      {
+        "name": "Знамение",
+        "year": 2009,
+        "imdb": "tt0448011",
+        "original": "Knowing"
+      },
+      {
+        "name": "Не смотрите наверх",
+        "year": 2021,
+        "imdb": "tt11286314",
+        "original": "Don't Look Up"
+      },
+      {
+        "name": "Я - легенда",
+        "year": 2007,
+        "imdb": "tt0480249",
+        "original": "I Am Legend"
+      },
+      {
+        "name": "Война миров",
+        "year": 2005,
+        "imdb": "tt0407304",
+        "original": "War of the Worlds"
+      },
+      {
+        "name": "День независимости",
+        "year": 1996,
+        "imdb": "tt0116629",
+        "original": "Independence Day"
+      },
+      {
+        "name": "Посейдон",
+        "year": 2006,
+        "imdb": "tt0409182",
+        "original": "Poseidon"
+      },
+      {
+        "name": "Глубоководный горизонт",
+        "year": 2016,
+        "imdb": "tt1860357",
+        "original": "Deepwater Horizon"
+      },
+      {
+        "name": "Неуправляемый",
+        "year": 2010,
+        "imdb": "tt0477080",
+        "original": "Unstoppable"
+      },
+      {
+        "name": "Экипаж",
+        "year": 2016,
+        "imdb": "tt5653294",
+        "original": "Ekipazh"
+      },
+      {
+        "name": "Чудо на Гудзоне",
+        "year": 2016,
+        "imdb": "tt3263904",
+        "original": "Sully"
+      },
+      {
+        "name": "Метро",
+        "year": 2013,
+        "imdb": "tt2649128",
+        "original": "Metro"
+      },
+      {
+        "name": "Аполлон-13",
+        "year": 1995,
+        "imdb": "tt0112384",
+        "original": "Apollo 13"
+      },
+      {
+        "name": "Идеальный шторм",
+        "year": 2000,
+        "imdb": "tt0177971",
+        "original": "The Perfect Storm"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_34",
+    "title": "Мир антиутопий",
+    "start": "08-11",
+    "end": "08-21",
+    "entries": [
+      {
+        "name": "Голодные игры",
+        "year": 2012,
+        "imdb": "tt1392170",
+        "original": "The Hunger Games"
+      },
+      {
+        "name": "Голодные игры: И вспыхнет пламя",
+        "year": 2013,
+        "imdb": "tt1951264",
+        "original": "The Hunger Games: Catching Fire"
+      },
+      {
+        "name": "Голодные игры: Сойка-пересмешница. Часть 1",
+        "year": 2014,
+        "imdb": "tt1951265",
+        "original": "The Hunger Games: Mockingjay - Part 1"
+      },
+      {
+        "name": "Голодные игры: Сойка-пересмешница. Часть 2",
+        "year": 2015,
+        "imdb": "tt1951266",
+        "original": "The Hunger Games: Mockingjay - Part 2"
+      },
+      {
+        "name": "Голодные игры: Баллада о змеях и певчих птицах",
+        "year": 2023,
+        "imdb": "tt10545296",
+        "original": "The Hunger Games: The Ballad of Songbirds & Snakes"
+      },
+      {
+        "name": "Дивергент",
+        "year": 2014,
+        "imdb": "tt1840309",
+        "original": "Divergent"
+      },
+      {
+        "name": "Дивергент, глава 2: Инсургент",
+        "year": 2015,
+        "imdb": "tt2908446",
+        "original": "The Divergent Series: Insurgent"
+      },
+      {
+        "name": "Дивергент, глава 3: За стеной",
+        "year": 2016,
+        "imdb": "tt3410834",
+        "original": "The Divergent Series: Allegiant"
+      },
+      {
+        "name": "Бегущий в лабиринте",
+        "year": 2014,
+        "imdb": "tt1790864",
+        "original": "The Maze Runner"
+      },
+      {
+        "name": "Бегущий в лабиринте: Испытание огнем",
+        "year": 2015,
+        "imdb": "tt4046784",
+        "original": "Maze Runner: The Scorch Trials"
+      },
+      {
+        "name": "Бегущий в лабиринте: Лекарство от смерти",
+        "year": 2018,
+        "imdb": "tt4500922",
+        "original": "Maze Runner: The Death Cure"
+      },
+      {
+        "name": "Эквилибриум",
+        "year": 2002,
+        "imdb": "tt0238380",
+        "original": "Equilibrium"
+      },
+      {
+        "name": "V значит вендетта",
+        "year": 2005,
+        "imdb": "tt0434409",
+        "original": "V for Vendetta"
+      },
+      {
+        "name": "Гаттака",
+        "year": 1997,
+        "imdb": "tt0119177",
+        "original": "Gattaca"
+      },
+      {
+        "name": "Время",
+        "year": 2011,
+        "imdb": "tt1637688",
+        "original": "In Time"
+      },
+      {
+        "name": "Элизиум: Рай не на Земле",
+        "year": 2013,
+        "imdb": "tt1535108",
+        "original": "Elysium"
+      },
+      {
+        "name": "Дитя человеческое",
+        "year": 2006,
+        "imdb": "tt0206634",
+        "original": "Children of Men"
+      },
+      {
+        "name": "Особое мнение",
+        "year": 2002,
+        "imdb": "tt0181689",
+        "original": "Minority Report"
+      },
+      {
+        "name": "Бегущий по лезвию",
+        "year": 1982,
+        "imdb": "tt0083658",
+        "original": "Blade Runner"
+      },
+      {
+        "name": "Бегущий по лезвию 2049",
+        "year": 2017,
+        "imdb": "tt1856101",
+        "original": "Blade Runner 2049"
+      },
+      {
+        "name": "Матрица",
+        "year": 1999,
+        "imdb": "tt0133093",
+        "original": "The Matrix"
+      },
+      {
+        "name": "Безумный Макс: Дорога ярости",
+        "year": 2015,
+        "imdb": "tt1392190",
+        "original": "Mad Max: Fury Road"
+      },
+      {
+        "name": "Фуриоса: Хроники Безумного Макса",
+        "year": 2024,
+        "imdb": "tt12037194",
+        "original": "Furiosa: A Mad Max Saga"
+      },
+      {
+        "name": "Книга Илая",
+        "year": 2010,
+        "imdb": "tt1037705",
+        "original": "The Book of Eli"
+      },
+      {
+        "name": "1984",
+        "year": 1984,
+        "imdb": "tt0087803",
+        "original": "Nineteen Eighty-Four"
+      },
+      {
+        "name": "Судья Дредд",
+        "year": 1995,
+        "imdb": "tt0113492",
+        "original": "Judge Dredd"
+      },
+      {
+        "name": "Судья Дредд 3D",
+        "year": 2012,
+        "imdb": "tt1343727",
+        "original": "Dredd"
+      },
+      {
+        "name": "Первый игрок приготовься",
+        "year": 2018,
+        "imdb": "tt1677720",
+        "original": "Ready Player One"
+      },
+      {
+        "name": "Алита: Боевой ангел",
+        "year": 2019,
+        "imdb": "tt0437086",
+        "original": "Alita: Battle Angel"
+      },
+      {
+        "name": "Идиократия",
+        "year": 2006,
+        "imdb": "tt0387808",
+        "original": "Idiocracy"
+      },
+      {
+        "name": "Лобстер",
+        "year": 2015,
+        "imdb": "tt3464902",
+        "original": "The Lobster"
+      },
+      {
+        "name": "Вспомнить все",
+        "year": 1990,
+        "imdb": "tt0100802",
+        "original": "Total Recall"
+      },
+      {
+        "name": "Вспомнить все",
+        "year": 2012,
+        "imdb": "tt1386703",
+        "original": "Total Recall"
+      },
+      {
+        "name": "Район № 9",
+        "year": 2009,
+        "imdb": "tt1136608",
+        "original": "District 9"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_35",
+    "title": "Мир бизнеса",
+    "start": "09-10",
+    "end": "09-20",
+    "entries": [
+      {
+        "name": "Волк с Уолл-стрит",
+        "year": 2013,
+        "imdb": "tt0993846",
+        "original": "The Wolf of Wall Street"
+      },
+      {
+        "name": "Игра на понижение",
+        "year": 2015,
+        "imdb": "tt1596363",
+        "original": "The Big Short"
+      },
+      {
+        "name": "Предел риска",
+        "year": 2011,
+        "imdb": "tt1615147",
+        "original": "Margin Call"
+      },
+      {
+        "name": "Аферист",
+        "year": 1999,
+        "imdb": "tt0131566",
+        "original": "Rogue Trader"
+      },
+      {
+        "name": "Лжец, Великий и Ужасный",
+        "year": 2017,
+        "imdb": "tt1933667",
+        "original": "The Wizard of Lies"
+      },
+      {
+        "name": "Социальная сеть",
+        "year": 2010,
+        "imdb": "tt1285016",
+        "original": "The Social Network"
+      },
+      {
+        "name": "Основатель",
+        "year": 2016,
+        "imdb": "tt4276820",
+        "original": "The Founder"
+      },
+      {
+        "name": "Джобс: Империя соблазна",
+        "year": 2013,
+        "imdb": "tt2357129",
+        "original": "Jobs"
+      },
+      {
+        "name": "Пираты Силиконовой долины",
+        "year": 1999,
+        "imdb": "tt0168122",
+        "original": "Pirates of Silicon Valley"
+      },
+      {
+        "name": "Тетрис",
+        "year": 2023,
+        "imdb": "tt12758060",
+        "original": "Tetris"
+      },
+      {
+        "name": "Ford против Ferrari",
+        "year": 2019,
+        "imdb": "tt1950186",
+        "original": "Ford v Ferrari"
+      },
+      {
+        "name": "Ламборгини: Человек-легенда",
+        "year": 2022,
+        "imdb": "tt5533370",
+        "original": "Lamborghini: The Man Behind the Legend"
+      },
+      {
+        "name": "Феррари",
+        "year": 2023,
+        "imdb": "tt3758542",
+        "original": "Ferrari"
+      },
+      {
+        "name": "Дом Gucci",
+        "year": 2021,
+        "imdb": "tt11214590",
+        "original": "House of Gucci"
+      },
+      {
+        "name": "В погоне за счастьем",
+        "year": 2006,
+        "imdb": "tt0454921",
+        "original": "The Pursuit of Happyness"
+      },
+      {
+        "name": "Человек, который изменил все",
+        "year": 2011,
+        "imdb": "tt1210166",
+        "original": "Moneyball"
+      },
+      {
+        "name": "Дьявол носит Prada",
+        "year": 2006,
+        "imdb": "tt0458352",
+        "original": "The Devil Wears Prada"
+      },
+      {
+        "name": "Оружейный барон",
+        "year": 2005,
+        "imdb": "tt0399295",
+        "original": "Lord of War"
+      },
+      {
+        "name": "Авиатор",
+        "year": 2004,
+        "imdb": "tt0338751",
+        "original": "The Aviator"
+      },
+      {
+        "name": "Нефть",
+        "year": 2007,
+        "imdb": "tt0469494",
+        "original": "There Will Be Blood"
+      },
+      {
+        "name": "Золото",
+        "year": 2016,
+        "imdb": "tt1800302",
+        "original": "Gold"
+      },
+      {
+        "name": "Афера по-американски",
+        "year": 2013,
+        "imdb": "tt1800241",
+        "original": "American Hustle"
+      },
+      {
+        "name": "Большая игра",
+        "year": 2017,
+        "imdb": "tt4209788",
+        "original": "Molly's Game"
+      },
+      {
+        "name": "Майкл Клейтон",
+        "year": 2007,
+        "imdb": "tt0465538",
+        "original": "Michael Clayton"
+      },
+      {
+        "name": "Кадры",
+        "year": 2013,
+        "imdb": "tt2234155",
+        "original": "The Internship"
+      },
+      {
+        "name": "Стажер",
+        "year": 2015,
+        "imdb": "tt2361509",
+        "original": "The Intern"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_36",
+    "title": "Необыкновенные истории",
+    "start": "10-10",
+    "end": "10-20",
+    "entries": [
+      {
+        "name": "Области тьмы",
+        "year": 2011,
+        "imdb": "tt1219289",
+        "original": "Limitless"
+      },
+      {
+        "name": "Люси",
+        "year": 2014,
+        "imdb": "tt2872732",
+        "original": "Lucy"
+      },
+      {
+        "name": "Телепорт",
+        "year": 2008,
+        "imdb": "tt0489099",
+        "original": "Jumper"
+      },
+      {
+        "name": "Зеленая миля",
+        "year": 1999,
+        "imdb": "tt0120689",
+        "original": "The Green Mile"
+      },
+      {
+        "name": "Загадочная история Бенджамина Баттона",
+        "year": 2008,
+        "imdb": "tt0421715",
+        "original": "The Curious Case of Benjamin Button"
+      },
+      {
+        "name": "Форрест Гамп",
+        "year": 1994,
+        "imdb": "tt0109830",
+        "original": "Forrest Gump"
+      },
+      {
+        "name": "Большая рыба",
+        "year": 2003,
+        "imdb": "tt0319061",
+        "original": "Big Fish"
+      },
+      {
+        "name": "Невероятная жизнь Уолтера Митти",
+        "year": 2013,
+        "imdb": "tt0359950",
+        "original": "The Secret Life of Walter Mitty"
+      },
+      {
+        "name": "Знакомьтесь, Джо Блэк",
+        "year": 1998,
+        "imdb": "tt0119643",
+        "original": "Meet Joe Black"
+      },
+      {
+        "name": "Всегда говори «Да»",
+        "year": 2008,
+        "imdb": "tt1068680",
+        "original": "Yes Man"
+      },
+      {
+        "name": "Чего хотят женщины",
+        "year": 2000,
+        "imdb": "tt0207201",
+        "original": "What Women Want"
+      },
+      {
+        "name": "Из 13 в 30",
+        "year": 2004,
+        "imdb": "tt0337563",
+        "original": "13 Going on 30"
+      },
+      {
+        "name": "Век Адалин",
+        "year": 2015,
+        "imdb": "tt1655441",
+        "original": "The Age of Adaline"
+      },
+      {
+        "name": "Жена путешественника во времени",
+        "year": 2009,
+        "imdb": "tt0452694",
+        "original": "The Time Traveler's Wife"
+      },
+      {
+        "name": "Хэнкок",
+        "year": 2008,
+        "imdb": "tt0448157",
+        "original": "Hancock"
+      },
+      {
+        "name": "Трасса 60",
+        "year": 2002,
+        "imdb": "tt0165832",
+        "original": "Interstate 60: Episodes of the Road"
+      },
+      {
+        "name": "Вечное сияние чистого разума",
+        "year": 2004,
+        "imdb": "tt0338013",
+        "original": "Eternal Sunshine of the Spotless Mind"
+      },
+      {
+        "name": "Невероятная история Генри Шугара",
+        "year": 2023,
+        "imdb": "tt16968450",
+        "original": "The Wonderful Story of Henry Sugar"
+      },
+      {
+        "name": "Бедные-несчастные",
+        "year": 2023,
+        "imdb": "tt14230458",
+        "original": "Poor Things"
+      }
+    ]
+  },
+  {
+    "id": "seasonal_37",
+    "title": "Запутанные расследования",
+    "start": "11-10",
+    "end": "11-20",
+    "entries": [
+      {
+        "name": "Достать ножи",
+        "year": 2019,
+        "imdb": "tt8946378",
+        "original": "Knives Out"
+      },
+      {
+        "name": "Достать ножи: Стеклянная луковица",
+        "year": 2022,
+        "imdb": "tt11564570",
+        "original": "Glass Onion"
+      },
+      {
+        "name": "Достать ножи: Воскрешение покойника",
+        "year": 2025,
+        "imdb": "tt14364480",
+        "original": "Wake Up Dead Man"
+      },
+      {
+        "name": "Убийство в Восточном экспрессе",
+        "year": 2017,
+        "imdb": "tt3402236",
+        "original": "Murder on the Orient Express"
+      },
+      {
+        "name": "Смерть на Ниле",
+        "year": 2022,
+        "imdb": "tt7657566",
+        "original": "Death on the Nile"
+      },
+      {
+        "name": "Призраки в Венеции",
+        "year": 2023,
+        "imdb": "tt22687790",
+        "original": "A Haunting in Venice"
+      },
+      {
+        "name": "Зло под солнцем",
+        "year": 1982,
+        "imdb": "tt0083908",
+        "original": "Evil Under the Sun"
+      },
+      {
+        "name": "Шерлок Холмс",
+        "year": 2009,
+        "imdb": "tt0988045",
+        "original": "Sherlock Holmes"
+      },
+      {
+        "name": "Шерлок Холмс: Игра теней",
+        "year": 2011,
+        "imdb": "tt1515091",
+        "original": "Sherlock Holmes: A Game of Shadows"
+      },
+      {
+        "name": "Энола Холмс",
+        "year": 2020,
+        "imdb": "tt7846844",
+        "original": "Enola Holmes"
+      },
+      {
+        "name": "Энола Холмс 2",
+        "year": 2022,
+        "imdb": "tt14641788",
+        "original": "Enola Holmes 2"
+      },
+      {
+        "name": "Тайна в его глазах",
+        "year": 2009,
+        "imdb": "tt1305806",
+        "original": "El secreto de sus ojos"
+      },
+      {
+        "name": "Багровые реки",
+        "year": 2000,
+        "imdb": "tt0228786",
+        "original": "Les rivières pourpres"
+      },
+      {
+        "name": "Пропавшая",
+        "year": 2023,
+        "imdb": "tt10855768",
+        "original": "Missing"
+      },
+      {
+        "name": "Простая просьба",
+        "year": 2018,
+        "imdb": "tt7040874",
+        "original": "A Simple Favor"
+      },
+      {
+        "name": "Воспоминания об убийстве",
+        "year": 2003,
+        "imdb": "tt0353969",
+        "original": "Salinui chueok"
+      },
+      {
+        "name": "Линкольн для адвоката",
+        "year": 2011,
+        "imdb": "tt1189340",
+        "original": "The Lincoln Lawyer"
+      },
+      {
+        "name": "Судья",
+        "year": 2014,
+        "imdb": "tt1872194",
+        "original": "The Judge"
+      },
+      {
+        "name": "12 разгневанных мужчин",
+        "year": 1957,
+        "imdb": "tt0050083",
+        "original": "12 Angry Men"
+      },
+      {
+        "name": "Время убивать",
+        "year": 1996,
+        "imdb": "tt0117913",
+        "original": "A Time to Kill"
+      },
+      {
+        "name": "Код да Винчи",
+        "year": 2006,
+        "imdb": "tt0382625",
+        "original": "The Da Vinci Code"
+      },
+      {
+        "name": "Ангелы и демоны",
+        "year": 2009,
+        "imdb": "tt0808151",
+        "original": "Angels & Demons"
+      },
+      {
+        "name": "Инферно",
+        "year": 2016,
+        "imdb": "tt3062096",
+        "original": "Inferno"
+      }
+    ]
+  }
+]
+}
