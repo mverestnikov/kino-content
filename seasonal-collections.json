@@ -1,4 +1,4 @@
-{"schemaVersion": 1, "revision": 1, "collections":
+{"schemaVersion": 1, "revision": 2, "collections":
 [
   {
     "id": "seasonal_01",
@@ -2423,6 +2423,18 @@
         "year": 2016,
         "imdb": "tt3183660",
         "original": "Fantastic Beasts and Where to Find Them"
+      },
+      {
+        "name": "Фантастические твари: Преступления Грин-де-Вальда",
+        "year": 2018,
+        "imdb": "tt4123430",
+        "original": "Fantastic Beasts: The Crimes of Grindelwald"
+      },
+      {
+        "name": "Фантастические твари: Тайны Дамблдора",
+        "year": 2022,
+        "imdb": "tt4123432",
+        "original": "Fantastic Beasts: The Secrets of Dumbledore"
       },
       {
         "name": "Властелин колец: Братство кольца",
