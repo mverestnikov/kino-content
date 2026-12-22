@@ -1,4 +1,4 @@
-{"schemaVersion": 1, "revision": 2, "collections":
+{"schemaVersion": 1, "revision": 3, "collections":
 [
   {
     "id": "seasonal_01",
@@ -125,6 +125,12 @@
         "year": 2001,
         "imdb": "tt0243155",
         "original": "Bridget Jones's Diary"
+      },
+      {
+        "name": "О чём ещё говорят мужчины",
+        "year": 2011,
+        "imdb": "tt1863347",
+        "original": "What Men Still Talk About"
       }
     ]
   },
